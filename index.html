@@ -717,7 +717,7 @@
   /* ---------- SUCCESS PARTNERS ---------- */
   .partner-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden;}
   @media (max-width:980px){ .partner-grid{grid-template-columns:repeat(3,1fr);} }
-  @media (max-width:560px){ .partner-grid{grid-template-columns:repeat(2,1fr);} .partner:last-child:nth-child(odd){grid-column:1/-1;} .partner{min-height:150px;} }
+  @media (max-width:560px){ .partner-grid{grid-template-columns:repeat(2,1fr);} .partner{min-height:150px;} }
   .partner{position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:10px; min-height:168px; padding:26px 14px; background:var(--bg); overflow:hidden; isolation:isolate; transition:background .35s ease;}
   .partner::before{content:""; position:absolute; inset:0; z-index:-1; opacity:0; transition:opacity .35s ease; background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%), rgba(224,183,104,.14), transparent 70%);}
   .partner:hover{background:var(--surface);} .partner:hover::before{opacity:1;}
@@ -865,7 +865,7 @@
     <div class="explore-grid">
       <a class="explore-card reveal" href="#designs">
         <span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>
-        <span class="explore-body"><span class="explore-kicker">108 projects</span><h3>Designs</h3><p>Social media and campaign work across retail, medical, finance, restaurants and tourism.</p><span class="explore-go">Browse designs <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        <span class="explore-body"><span class="explore-kicker">127 projects</span><h3>Designs</h3><p>Social media and campaign work across retail, medical, automotive, finance, restaurants and tourism.</p><span class="explore-go">Browse designs <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
       <a class="explore-card reveal" href="#videos">
         <span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4V8z"/></svg></span>
@@ -1011,6 +1011,7 @@
       </div>
       <div class="partner-grid">
         <div class="partner reveal"><span class="partner-mark">SD</span><span class="partner-name">Saudi Doors Factory</span><span class="partner-ind">Manufacturing</span></div>
+        <div class="partner reveal"><span class="partner-mark">DC</span><span class="partner-name">Double Check</span><span class="partner-ind">Car Services · Madinah</span></div>
         <div class="partner reveal"><span class="partner-mark">TM</span><span class="partner-name">Al Thamal Medical Center</span><span class="partner-ind">Medical</span></div>
         <div class="partner reveal"><span class="partner-mark">DH</span><span class="partner-name">Digestive Health Clinic</span><span class="partner-ind">Medical · Makkah</span></div>
         <div class="partner reveal"><span class="partner-mark">OF</span><span class="partner-name">Orchid for Family Medicine</span><span class="partner-ind">Medical</span></div>
@@ -1335,8 +1336,8 @@
 <div class="view" id="view-designs" hidden>
 <section id="designs">
  <div class="wrap">
-  <div class="section-head reveal"><h2 class="section-title title-with-icon"><span class="title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>Designs</h2><p class="section-note">Social media &amp; campaign designs across retail, medical, finance, restaurants and tourism.</p></div>
-<div class="filter-bar" id="designTabs"><button class="filter-btn active" data-tab="campaigns" type="button">Campaigns</button><button class="filter-btn" data-tab="medical" type="button">Medical</button><button class="filter-btn" data-tab="finance" type="button">Finance</button><button class="filter-btn" data-tab="restaurants" type="button">Restaurants</button><button class="filter-btn" data-tab="various" type="button">Various Brands</button><button class="filter-btn" data-tab="tourism" type="button">Tourism</button></div>
+  <div class="section-head reveal"><h2 class="section-title title-with-icon"><span class="title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>Designs</h2><p class="section-note">Social media &amp; campaign designs across retail, medical, automotive, finance, restaurants and tourism.</p></div>
+<div class="filter-bar" id="designTabs"><button class="filter-btn active" data-tab="campaigns" type="button">Campaigns</button><button class="filter-btn" data-tab="medical" type="button">Medical</button><button class="filter-btn" data-tab="finance" type="button">Finance</button><button class="filter-btn" data-tab="automotive" type="button">Automotive</button><button class="filter-btn" data-tab="restaurants" type="button">Restaurants</button><button class="filter-btn" data-tab="various" type="button">Various Brands</button><button class="filter-btn" data-tab="tourism" type="button">Tourism</button></div>
 <div class="design-panel" data-panel="social">
 <div class="category-block" data-category="campaigns"><p class="category-label">Campaign key visuals</p>
 <div class="work-grid">
@@ -1552,6 +1553,91 @@
 
       </div>
 
+      <div class="category-block" data-category="automotive" hidden>
+        <p class="category-label">Automotive</p>
+
+        <div class="brand-group">
+          <p class="brand-group-label">Double Check — Car Services, Madinah</p>
+          <div class="design-grid">
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/9e566413727b.webp" alt="Double Check Car Services — Are Your Tyres Road-Ready?">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Are Your Tyres Road-Ready?</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/14fffe651046.webp" alt="Double Check Car Services — Winter Car-Prep Checklist">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Winter Car-Prep Checklist</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/b7a931456d03.webp" alt="Double Check Car Services — Professional Maintenance, Trusted Service">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Professional Maintenance, Trusted Service</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/aa4fb5da9b0e.webp" alt="Double Check Car Services — Feel the Difference on Every Drive">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Feel the Difference on Every Drive</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/a0295fc19976.webp" alt="Double Check Car Services — 3 Warning Signs Your Car Is Giving You">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">3 Warning Signs Your Car Is Giving You</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/516b4b409b86.webp" alt="Double Check Car Services — Warning Light — Check Engine">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Warning Light — Check Engine</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/34c96e3c1655.webp" alt="Double Check Car Services — Warning Light — Oil Pressure">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Warning Light — Oil Pressure</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/5348cc3aac4c.webp" alt="Double Check Car Services — Warning Light — Battery">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Warning Light — Battery</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/e42b40698984.webp" alt="Double Check Car Services — Accurate Diagnosis Comes First">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Accurate Diagnosis Comes First</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/f8c11db9a88a.webp" alt="Double Check Car Services — Expertise Behind Every Drive">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Expertise Behind Every Drive</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/868677e93867.webp" alt="Double Check Car Services — Small Faults Become Big Problems">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Small Faults Become Big Problems</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/539e656425cc.webp" alt="Double Check Car Services — Trust Starts With the First Visit">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Trust Starts With the First Visit</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/c08c06d598a8.webp" alt="Double Check Car Services — Quality You Deserve, Price That Fits">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Quality You Deserve, Price That Fits</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/84a480d91d2d.webp" alt="Double Check Car Services — Myth vs Fact — Coolant">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Myth vs Fact — Coolant</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/1b6802b22d5b.webp" alt="Double Check Car Services — Regular Maintenance, Ready for Every Drive">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Regular Maintenance, Ready for Every Drive</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/753732047ae6.webp" alt="Double Check Car Services — Don’t Get Lost in the Maze of Faults">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Don’t Get Lost in the Maze of Faults</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/09c6cda59c19.webp" alt="Double Check Car Services — Did You Know? Tyre Pressure &amp; Fuel">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Did You Know? Tyre Pressure &amp; Fuel</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/d7f6701153a1.webp" alt="Double Check Car Services — Sudden Faults OFF, Regular Maintenance ON">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Sudden Faults OFF, Regular Maintenance ON</div></div>
+            </div>
+            <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/07ff59de18a8.webp" alt="Double Check Car Services — Time for Service — Book Now">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Time for Service — Book Now</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
       <div class="category-block" data-category="finance" hidden>
         <p class="category-label">Finance</p>
 
