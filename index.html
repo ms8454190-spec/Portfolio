@@ -726,6 +726,8 @@
   .partner-mark img{width:100%; height:100%; object-fit:contain; border-radius:50%; filter:grayscale(1) brightness(1.4); transition:filter .35s ease;}
   .partner:hover .partner-mark{border-color:var(--gold); background:var(--gold); color:#141410; transform:translateY(-3px) rotate(-6deg);}
   .partner:hover .partner-mark img{filter:none;}
+  .partner-logo{height:58px; width:auto; max-width:88%; object-fit:contain; filter:grayscale(1) brightness(1.5); opacity:.85; transition:filter .35s ease, opacity .35s ease, transform .35s ease;}
+  .partner:hover .partner-logo{filter:none; opacity:1; transform:translateY(-3px);}
   .partner-name{font-weight:600; font-size:.93rem; line-height:1.3; color:var(--ink);}
   .partner-ind{font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-dim);}
   .partner-grid .reveal:nth-child(5n+1){transition-delay:.02s;} .partner-grid .reveal:nth-child(5n+2){transition-delay:.08s;}
@@ -1022,7 +1024,7 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
       </div>
       <div class="partner-grid">
         <div class="partner reveal"><span class="partner-mark">SD</span><span class="partner-name">Saudi Doors Factory</span><span class="partner-ind">Manufacturing</span></div>
-        <div class="partner reveal"><span class="partner-mark">DC</span><span class="partner-name">Double Check</span><span class="partner-ind">Car Services · Madinah</span></div>
+        <div class="partner reveal"><img class="partner-logo" src="images/logo-double-check-03bd97.webp" alt="Double Check Car Services logo" loading="lazy" decoding="async" width="422" height="180"><span class="partner-name">Double Check</span><span class="partner-ind">Car Services · Madinah</span></div>
         <div class="partner reveal"><span class="partner-mark">TM</span><span class="partner-name">Al Thamal Medical Center</span><span class="partner-ind">Medical</span></div>
         <div class="partner reveal"><span class="partner-mark">DH</span><span class="partner-name">Digestive Health Clinic</span><span class="partner-ind">Medical · Makkah</span></div>
         <div class="partner reveal"><span class="partner-mark">OF</span><span class="partner-name">Orchid for Family Medicine</span><span class="partner-ind">Medical</span></div>
