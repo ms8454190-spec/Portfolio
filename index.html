@@ -510,7 +510,7 @@
   .empty-state{border:1px dashed var(--line); padding:72px 24px; text-align:center; color:var(--ink-dim);}
   .empty-state p{margin:0;}
   .design-panel .category-block{margin-bottom:52px;}
-  .category-block[hidden]{display:none;}
+  .category-block[hidden],.brand-group[hidden],.design-card[hidden],.poster-card[hidden]{display:none;}
 
   .explore{padding:56px 0 8px;}
   .explore-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
@@ -918,10 +918,10 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
     <a class="nav-mark" href="#home"><img class="nav-photo" alt="Mahmoud Samy" width="40" height="40" src="data:image/webp;base64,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" onerror="this.onerror=null;this.src='https://ms8454190-spec.github.io/Portfolio/images/124230c6d23d.webp'">Mahmoud Samy</a>
     <ul class="nav-links">
       <li><a href="#home" data-nav="home">Home</a></li>
-      <li><a href="#videos" data-nav="videos">Videos</a></li>
-      <li><a href="#designs" data-nav="designs">Designs</a></li>
       <li data-section="branding"><a href="#branding" data-nav="branding">Branding</a></li>
       <li data-section="packaging"><a href="#packaging" data-nav="packaging">Packaging</a></li>
+      <li><a href="#designs" data-nav="designs">Social Media</a></li>
+      <li><a href="#videos" data-nav="videos">Videos</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -952,14 +952,6 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
 <section class="explore">
   <div class="wrap">
     <div class="explore-grid">
-      <a class="explore-card reveal" href="#designs">
-        <span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>
-        <span class="explore-body"><span class="explore-kicker">159 designs</span><h3>Designs</h3><p>Social media and campaign work across retail, medical, automotive, finance, restaurants and tourism.</p><span class="explore-go">Browse designs <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
-      </a>
-      <a class="explore-card reveal" href="#videos">
-        <span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4V8z"/></svg></span>
-        <span class="explore-body"><span class="explore-kicker">55 edits</span><h3>Videos</h3><p>Promotional and brand video edits, motion and campaign films.</p><span class="explore-go">Watch videos <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
-      </a>
       <a class="explore-card reveal" href="#branding" data-section="branding">
         <span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="4"/></svg></span>
         <span class="explore-body"><span class="explore-kicker">Case studies</span><h3>Branding</h3><p>Logos and full brand identities: colour, typography and brand applications.</p><span class="explore-go">View branding <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
@@ -967,6 +959,14 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
       <a class="explore-card reveal" href="#packaging" data-section="packaging">
         <span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg></span>
         <span class="explore-body"><span class="explore-kicker">Case studies</span><h3>Packaging</h3><p>Box and packaging design, from structure to the finished product.</p><span class="explore-go">View packaging <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+      </a>
+      <a class="explore-card reveal" href="#designs">
+        <span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>
+        <span class="explore-body"><span class="explore-kicker">159 designs</span><h3>Social Media</h3><p>Social media and campaign work across medical, restaurants, finance, automotive, tourism and consumer brands.</p><span class="explore-go">View social media <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+      </a>
+      <a class="explore-card reveal" href="#videos">
+        <span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4V8z"/></svg></span>
+        <span class="explore-body"><span class="explore-kicker">55 edits</span><h3>Videos</h3><p>Promotional and brand video edits, motion and campaign films.</p><span class="explore-go">Watch videos <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
     </div>
   </div>
@@ -1448,10 +1448,83 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
 <div class="view" id="view-designs" hidden>
 <section id="designs">
  <div class="wrap">
-  <div class="section-head reveal"><h2 class="section-title title-with-icon"><span class="title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>Designs</h2><p class="section-note">Social media &amp; campaign designs across retail, medical, automotive, finance, restaurants and tourism.</p></div>
-<div class="filter-bar" id="designTabs"><button class="filter-btn active" data-tab="campaigns" type="button">Campaigns</button><button class="filter-btn" data-tab="medical" type="button">Medical</button><button class="filter-btn" data-tab="finance" type="button">Finance</button><button class="filter-btn" data-tab="automotive" type="button">Automotive</button><button class="filter-btn" data-tab="restaurants" type="button">Restaurants</button><button class="filter-btn" data-tab="various" type="button">Various Brands</button><button class="filter-btn" data-tab="tourism" type="button">Tourism</button></div>
+  <div class="section-head reveal"><h2 class="section-title title-with-icon"><span class="title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>Social Media &amp; Campaigns</h2><p class="section-note">Social media and campaign designs for brands in Saudi Arabia, the Gulf and Egypt, grouped by industry.</p></div>
+<div class="filter-bar" id="designTabs"><button class="filter-btn active" data-tab="selected" type="button">Selected Work</button><button class="filter-btn" data-tab="medical" type="button">Medical</button><button class="filter-btn" data-tab="restaurants" type="button">Restaurants</button><button class="filter-btn" data-tab="finance" type="button">Finance</button><button class="filter-btn" data-tab="automotive" type="button">Automotive</button><button class="filter-btn" data-tab="tourism" type="button">Tourism &amp; Umrah</button><button class="filter-btn" data-tab="consumer" type="button">Consumer Brands</button></div>
 <div class="design-panel" data-panel="social">
-<div class="category-block" data-category="campaigns"><p class="category-label">Campaign key visuals</p>
+<div class="category-block" data-category="selected">
+        <p class="category-label">Selected work</p>
+        <div class="work-grid" style="margin-bottom:18px;">
+          <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/55a7ca4ed691.webp" alt="Becafe Gold — refresh campaign"><span class="poster-tag">FMCG / Coffee</span><span class="poster-title">Becafe Gold — Refresh</span></div>
+          <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/5f02402378ad.webp" alt="InstaPay — charge, pay, control campaign"><span class="poster-tag">Fintech</span><span class="poster-title">InstaPay — Charge &amp; Control</span></div>
+        </div>
+        <div class="design-grid">
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/59ba5abccc0b.webp" alt="Kabsat Suwailem — Kabsa With a Different Presence">
+              <div class="design-caption"><div class="brand">Kabsat Suwailem</div><div class="title">Kabsa With a Different Presence</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/660b23b0f9e8.webp" alt="Al Thamal Medical Center — eye campaign: Your Eyes Are the First Line of Defense">
+              <div class="design-caption"><div class="brand">Al Thamal Medical Center</div><div class="title">Your Eyes Are the First Line of Defense</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/8e2e2dddc405.webp" alt="Hot Chicken — Crunch, The Proper Way">
+              <div class="design-caption"><div class="brand">Hot Chicken</div><div class="title">Crunch, The Proper Way</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/c08c06d598a8.webp" alt="Double Check Car Services — Quality You Deserve, Price That Fits">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Quality You Deserve, Price That Fits</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/50efe9b5cd16.webp" alt="Al Thamal Medical Center — eye campaign: Keep Your Eyes on the Throne">
+              <div class="design-caption"><div class="brand">Al Thamal Medical Center</div><div class="title">Keep Your Eyes on the Throne</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/a503f111356f.webp" alt="United Tour Services — your heart beat you to Mecca">
+              <div class="design-caption"><div class="brand">United Tour Services</div><div class="title">Curtain Reveal — Clock Tower</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/e7885cd75d69.webp" alt="Digestive Health Clinic — No More Burning — Your Stomach Can't Take It">
+              <div class="design-caption"><div class="brand">Digestive Health Clinic</div><div class="title">No More Burning — Your Stomach Can't Take It</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/f6f98132564c.webp" alt="Monday's Flavor — Rainbow Kabab">
+              <div class="design-caption"><div class="brand">Monday's Flavor</div><div class="title">Rainbow Kabab</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/9e566413727b.webp" alt="Double Check Car Services — Are Your Tyres Road-Ready?">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Are Your Tyres Road-Ready?</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/b81960e7fe15.webp" alt="Al Thamal Medical Center — eye campaign: Let Your Vision Be the Light">
+              <div class="design-caption"><div class="brand">Al Thamal Medical Center</div><div class="title">Let Your Vision Be the Light</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/3da55e12dea0.webp" alt="Hot Chicken — Inside the Package, Next Level">
+              <div class="design-caption"><div class="brand">Hot Chicken</div><div class="title">Inside the Package, Next Level</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/519f1c4c6ab0.webp" alt="United Tour Services — this year Mecca isn't just a wish">
+              <div class="design-caption"><div class="brand">United Tour Services</div><div class="title">"This Year, Mecca Isn't Just a Wish"</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/a44cbc44aaa0.webp" alt="Orchid for Family Medicine — Complete Family Care">
+              <div class="design-caption"><div class="brand">Orchid for Family Medicine</div><div class="title">Complete Family Care</div></div>
+            </div>
+          <div class="design-card reveal">
+            <img loading="lazy" decoding="async" src="images/f6754252b64a.webp" alt="V Super Soda — live the refreshment campaign">
+            <div class="design-caption"><div class="brand">V Super Soda</div><div class="title">Live the Refreshment</div></div>
+          </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/f9a8f2ecf04c.webp" alt="SuLinda — complete safe health routine campaign">
+              <div class="design-caption"><div class="brand">SuLinda</div><div class="title">Complete, Safe Health Routine</div></div>
+            </div>
+          <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/41a7fbb48289.webp" alt="Ayla Beach — Jordan trip, Amman Wadi Rum Taybet">
+              <div class="design-caption"><div class="brand">Ayla Beach</div><div class="title">Jordan Trip — Amman, Wadi Rum &amp; Tala Bay</div></div>
+            </div>
+        </div>
+      </div>
+<div class="category-block" data-category="consumer" hidden><p class="category-label">Consumer brands</p>
 <div class="work-grid">
         <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/a39937f49616.webp" alt="Seoudi Supermarket — White Friday campaign"><span class="poster-tag">Retail</span><span class="poster-title">Seoudi — White Friday</span></div>
         <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/5f02402378ad.webp" alt="InstaPay — charge, pay, control campaign"><span class="poster-tag">Fintech</span><span class="poster-title">InstaPay — Charge &amp; Control</span></div>
@@ -1459,12 +1532,30 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
         <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/a27e4c848d5f.webp" alt="Farm Products — our feed campaign"><span class="poster-tag">Agriculture</span><span class="poster-title">Farm Products — Our Feed</span></div>
         <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/bed7a0b60331.webp" alt="Delivery app — every minute makes a difference"><span class="poster-tag">Delivery App</span><span class="poster-title">Every Minute Makes a Difference</span></div>
         <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/03ffbe07599d.webp" alt="Delivery app — we deliver fast"><span class="poster-tag">Delivery App</span><span class="poster-title">We Deliver, Fast</span></div>
-        <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/3e3bc77b9123.webp" alt="Awlad Tata — North Coast seafood restaurant"><span class="poster-tag">Restaurant</span><span class="poster-title">Awlad Tata — North Coast</span></div>
         <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/8bb73ed02bc5.webp" alt="Molto Premium — lemon and mint lifestyle campaign"><span class="poster-tag">FMCG / Snacks</span><span class="poster-title">Molto — Lemon &amp; Mint</span></div>
         <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/5fc32cf7136a.webp" alt="Molto Premium — cheese lifestyle campaign"><span class="poster-tag">FMCG / Snacks</span><span class="poster-title">Molto — Cheese</span></div>
         <div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/5a10da0e51ee.webp" alt="Molto Premium — chilli and lemon lifestyle campaign"><span class="poster-tag">FMCG / Snacks</span><span class="poster-title">Molto — Chilli &amp; Lemon</span></div>
       </div>
-      <div class="work-caption">
+      <div style="margin-top:18px"><div class="design-grid">
+          <div class="design-card reveal">
+            <img loading="lazy" decoding="async" src="images/bd2054a24bc2.webp" alt="Chicken — order now campaign">
+            <div class="design-caption"><div class="brand">Chicken</div><div class="title">Order Now</div></div>
+          </div>
+          <div class="design-card reveal">
+            <img loading="lazy" decoding="async" src="images/f6754252b64a.webp" alt="V Super Soda — live the refreshment campaign">
+            <div class="design-caption"><div class="brand">V Super Soda</div><div class="title">Live the Refreshment</div></div>
+          </div>
+          <div class="design-card reveal">
+            <img loading="lazy" decoding="async" src="images/ec03781aa62f.webp" alt="Rovan — crushed red hot peppers campaign">
+            <div class="design-caption"><div class="brand">Rovan</div><div class="title">Crushed Red Hot Peppers</div></div>
+          </div>
+          <div class="design-card reveal">
+            <img loading="lazy" decoding="async" src="images/a006623b1943.webp" alt="Natures Aid — L-Arginine energy supplement campaign">
+            <div class="design-caption"><div class="brand">Natures Aid</div><div class="title">Your Energy Destination</div></div>
+          </div>
+        </div>
+      </div>
+<div class="work-caption">
         <span>Art direction &amp; key visual design across food, fintech, retail, agriculture and logistics brands.</span>
         <a href="https://www.behance.net/mahmoudsamy1" target="_blank" rel="noopener">See full case studies on Behance →</a>
       </div></div>
@@ -1875,6 +1966,13 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
         <p class="category-label">Restaurants</p>
 
         <div class="brand-group">
+          <p class="brand-group-label">Awlad Tata</p>
+          <div class="work-grid" style="margin-bottom:18px;">
+<div class="poster-card reveal"><img loading="lazy" decoding="async" src="images/3e3bc77b9123.webp" alt="Awlad Tata — North Coast seafood restaurant"><span class="poster-tag">Restaurant</span><span class="poster-title">Awlad Tata — North Coast</span></div>
+          </div>
+        </div>
+
+        <div class="brand-group">
           <p class="brand-group-label">Hot Chicken</p>
           <div class="work-grid" style="margin-bottom:18px;">
             <div class="poster-card reveal" style="grid-column:1 / -1;">
@@ -2093,28 +2191,6 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
               <img loading="lazy" decoding="async" src="images/e78e6709b17b.webp" alt="Kabsat Suwailem — Extras for the Table — Close-up">
               <div class="design-caption"><div class="brand">Kabsat Suwailem</div><div class="title">Extras for the Table — Close-up · Story</div></div>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="category-block" data-category="various" hidden>
-        <p class="category-label">Various Brands</p>
-        <div class="design-grid">
-          <div class="design-card reveal">
-            <img loading="lazy" decoding="async" src="images/bd2054a24bc2.webp" alt="Chicken — order now campaign">
-            <div class="design-caption"><div class="brand">Chicken</div><div class="title">Order Now</div></div>
-          </div>
-          <div class="design-card reveal">
-            <img loading="lazy" decoding="async" src="images/f6754252b64a.webp" alt="V Super Soda — live the refreshment campaign">
-            <div class="design-caption"><div class="brand">V Super Soda</div><div class="title">Live the Refreshment</div></div>
-          </div>
-          <div class="design-card reveal">
-            <img loading="lazy" decoding="async" src="images/ec03781aa62f.webp" alt="Rovan — crushed red hot peppers campaign">
-            <div class="design-caption"><div class="brand">Rovan</div><div class="title">Crushed Red Hot Peppers</div></div>
-          </div>
-          <div class="design-card reveal">
-            <img loading="lazy" decoding="async" src="images/a006623b1943.webp" alt="Natures Aid — L-Arginine energy supplement campaign">
-            <div class="design-caption"><div class="brand">Natures Aid</div><div class="title">Your Energy Destination</div></div>
           </div>
         </div>
       </div>
@@ -2530,6 +2606,25 @@ window.PACKAGING_PROJECTS = [
     tabs.forEach(function(x){x.classList.toggle('active',x===b);});
     blocks.forEach(function(c){c.hidden=(c.getAttribute('data-category')!==b.getAttribute('data-tab'));});
   });});
+
+  /* show the first 12 designs per category, the rest behind a button */
+  blocks.forEach(function(c){
+    if(c.getAttribute('data-category')==='selected') return;
+    var cards=c.querySelectorAll('.design-card, .poster-card'); var LIMIT=12, PER=3;
+    if(cards.length<=LIMIT+2) return;
+    var groups=c.querySelectorAll('.brand-group');
+    if(groups.length>1){
+      groups.forEach(function(g){ var gc=g.querySelectorAll('.design-card, .poster-card'); for(var i=PER;i<gc.length;i++){gc[i].hidden=true; gc[i].setAttribute('data-extra','');} });
+    } else {
+      for(var i=LIMIT;i<cards.length;i++){cards[i].hidden=true; cards[i].setAttribute('data-extra','');}
+    }
+    if(!c.querySelector('[data-extra]')) return;
+    c.querySelectorAll('.brand-group').forEach(function(g){ if(!g.querySelector('.design-card:not([hidden]), .poster-card:not([hidden])')){g.hidden=true; g.setAttribute('data-extra','');} });
+    var w=document.createElement('div'); w.className='more-wrap';
+    w.innerHTML='<button class="more-btn" type="button">Show all '+cards.length+' designs</button>';
+    c.appendChild(w);
+    w.querySelector('button').addEventListener('click',function(){ c.querySelectorAll('[data-extra]').forEach(function(x){x.hidden=false;}); w.remove(); });
+  });
 
   })();
 </script>
