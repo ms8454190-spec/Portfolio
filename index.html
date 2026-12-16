@@ -863,6 +863,7 @@
   .vmodal-close{position:absolute; top:18px; right:22px; width:46px; height:46px; border-radius:50%; border:1px solid var(--line); background:rgba(28,28,32,.8); color:var(--ink); font-size:1.6rem; line-height:1; cursor:pointer;}
   .vmodal-close:hover{border-color:var(--gold); color:var(--gold-soft);}
   @media (max-width:560px){ .vmodal{padding:12px;} .vmodal-frame{height:auto; width:88vw; max-height:80vh;} }
+  .vmodal-frame video{position:absolute; inset:0; width:100%; height:100%; background:#000; object-fit:contain;}
 </style>
 <style id="motion-plus">
 /* ===================== MOTION+ layer ===================== */
@@ -1265,15 +1266,15 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
         <h3 class="featured-label">Featured</h3>
         <div class="featured-grid">
           <div class="video-card reveal">
-            <div class="video-embed"><iframe src="https://drive.google.com/file/d/1Tk5UsvG8RrptmretUbitKN-479xVRXxt/preview" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="Featured Edit 01"></iframe></div>
+            <div class="video-embed" data-mp4="videos/v00.mp4" data-poster="videos/v00.jpg"><iframe src="https://drive.google.com/file/d/1Tk5UsvG8RrptmretUbitKN-479xVRXxt/preview" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="Featured Edit 01"></iframe></div>
             <div class="video-info"><div><p class="video-title">Featured Edit 01</p><p class="video-meta">Video edit</p></div><a class="video-open" href="https://drive.google.com/file/d/1Tk5UsvG8RrptmretUbitKN-479xVRXxt/view" target="_blank" rel="noopener">Drive &#8599;</a></div>
           </div>
           <div class="video-card reveal">
-            <div class="video-embed"><iframe src="https://drive.google.com/file/d/1HAVvCztu_TIhgt96TFpgyHBUzj1kaB-U/preview" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="Featured Edit 02"></iframe></div>
+            <div class="video-embed" data-mp4="videos/v01.mp4" data-poster="videos/v01.jpg"><iframe src="https://drive.google.com/file/d/1HAVvCztu_TIhgt96TFpgyHBUzj1kaB-U/preview" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="Featured Edit 02"></iframe></div>
             <div class="video-info"><div><p class="video-title">Featured Edit 02</p><p class="video-meta">Video edit</p></div><a class="video-open" href="https://drive.google.com/file/d/1HAVvCztu_TIhgt96TFpgyHBUzj1kaB-U/view" target="_blank" rel="noopener">Drive &#8599;</a></div>
           </div>
           <div class="video-card reveal">
-            <div class="video-embed"><iframe src="https://drive.google.com/file/d/1bLUCcjCtlUeHB8Fw3OTlGBJZufYhfC5B/preview" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="Featured Edit 03"></iframe></div>
+            <div class="video-embed" data-mp4="videos/v02.mp4" data-poster="videos/v02.jpg"><iframe src="https://drive.google.com/file/d/1bLUCcjCtlUeHB8Fw3OTlGBJZufYhfC5B/preview" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="Featured Edit 03"></iframe></div>
             <div class="video-info"><div><p class="video-title">Featured Edit 03</p><p class="video-meta">Video edit</p></div><a class="video-open" href="https://drive.google.com/file/d/1bLUCcjCtlUeHB8Fw3OTlGBJZufYhfC5B/view" target="_blank" rel="noopener">Drive &#8599;</a></div>
           </div>
           <div class="video-card reveal">
@@ -3029,8 +3030,9 @@ window.PACKAGING_PROJECTS = [
   document.body.appendChild(vm);
   var frame=vm.querySelector('.vmodal-frame'), ttl=vm.querySelector('.vmodal-title');
   function closeP(){ vm.classList.remove('open'); vm.setAttribute('aria-hidden','true'); frame.innerHTML=''; document.body.classList.remove('lb-lock'); }
-  window.openPlayer=function(src,title,wide){
+  window.openPlayer=function(src,title,wide,mp4){
     frame.className='vmodal-frame'+(wide?' wide':'');
+    if(mp4){ frame.innerHTML='<video src="'+mp4+'" controls autoplay playsinline preload="auto"></video>'; ttl.textContent=title; vm.classList.add('open'); vm.setAttribute('aria-hidden','false'); document.body.classList.add('lb-lock'); return; }
     var q=src+(src.indexOf('?')<0?'?':'&')+'vq=hd1080&hd=1';
     frame.innerHTML='<iframe src="'+q+'" title="'+title.replace(/"/g,'&quot;')+'" allow="autoplay; fullscreen" allowfullscreen></iframe>';
     ttl.textContent=title; vm.classList.add('open'); vm.setAttribute('aria-hidden','false'); document.body.classList.add('lb-lock');
@@ -3041,11 +3043,11 @@ window.PACKAGING_PROJECTS = [
     var src=f.getAttribute('src')||''; var m=src.match(/\/file\/d\/([^\/]+)\//); if(!m) return;
     var id=m[1], title=f.getAttribute('title')||'Video', wide=f.parentNode.classList.contains('is-wide');
     var b=document.createElement('button'); b.type='button'; b.className='v-poster'; b.setAttribute('aria-label','Play '+title);
-    var T='https://drive.google.com/thumbnail?id='+id+'&sz=';
-    b.innerHTML='<img loading="lazy" decoding="async" alt="" src="'+T+'w1080" srcset="'+T+'w720 720w, '+T+'w1080 1080w, '+T+'w1600 1600w" sizes="(max-width:560px) 50vw, 25vw"><span class="v-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
+    var T='https://drive.google.com/thumbnail?id='+id+'&sz=', mp4=f.parentNode.getAttribute('data-mp4'), pst=f.parentNode.getAttribute('data-poster');
+    b.innerHTML=(pst?'<img loading="lazy" decoding="async" alt="" src="'+pst+'">':'<img loading="lazy" decoding="async" alt="" src="'+T+'w1080" srcset="'+T+'w720 720w, '+T+'w1080 1080w, '+T+'w1600 1600w" sizes="(max-width:560px) 50vw, 25vw">')+'<span class="v-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
     var img=b.querySelector('img'); img.onerror=function(){ img.remove(); };
     f.parentNode.replaceChild(b,f);
-    b.addEventListener('click',function(){ openPlayer(src,title,wide); });
+    b.addEventListener('click',function(){ openPlayer(src,title,wide,mp4); });
   });
 })();
 </script>
