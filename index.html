@@ -256,7 +256,7 @@
   }
   .design-grid{display:grid; grid-template-columns:repeat(3, 1fr); align-items:start; gap:18px;}
   @media (max-width:820px){ .design-grid{grid-template-columns:repeat(2, 1fr);} }
-  @media (max-width:560px){ .design-grid{grid-template-columns:1fr;} }
+  @media (max-width:560px){ .design-grid{grid-template-columns:repeat(2, 1fr); gap:10px;} .design-grid .design-caption .title{font-size:.74rem; line-height:1.35;} }
 
   .filter-bar{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:44px;}
   .filter-btn{
@@ -811,6 +811,7 @@
     .bcase{padding-bottom:64px; margin-bottom:64px;}
   }
   [data-section][hidden]{display:none !important;}
+  @media (max-width:560px){ .section-title.title-with-icon{display:block; font-size:1.8rem; line-height:1.25;} .title-with-icon .title-icon{display:inline-flex; vertical-align:middle; margin-right:10px;} }
 </style>
 <style id="motion-plus">
 /* ===================== MOTION+ layer ===================== */
