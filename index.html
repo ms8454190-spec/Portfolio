@@ -853,6 +853,16 @@
   .video-embed .v-poster .v-play svg{width:22px; height:22px; margin-left:3px; fill:#fff;}
   .video-embed .v-poster:hover .v-play svg{fill:#121214;}
   @media (max-width:560px){ .video-embed .v-poster .v-play{width:44px; height:44px; margin:-22px 0 0 -22px;} .video-embed .v-poster .v-play svg{width:16px; height:16px;} }
+  .vmodal{position:fixed; inset:0; z-index:90; background:rgba(8,8,10,.92); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); display:flex; align-items:center; justify-content:center; opacity:0; visibility:hidden; transition:opacity .3s, visibility .3s; padding:20px;}
+  .vmodal.open{opacity:1; visibility:visible;}
+  .vmodal-box{display:flex; flex-direction:column; align-items:center; gap:12px;}
+  .vmodal-frame{position:relative; height:min(84vh, 860px); aspect-ratio:9/16; max-width:92vw; border-radius:12px; overflow:hidden; background:#000; box-shadow:0 30px 80px rgba(0,0,0,.6);}
+  .vmodal-frame.wide{height:auto; width:min(1100px, 92vw); aspect-ratio:16/9;}
+  .vmodal-frame iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+  .vmodal-title{margin:0; color:var(--ink-dim); font-size:.9rem;}
+  .vmodal-close{position:absolute; top:18px; right:22px; width:46px; height:46px; border-radius:50%; border:1px solid var(--line); background:rgba(28,28,32,.8); color:var(--ink); font-size:1.6rem; line-height:1; cursor:pointer;}
+  .vmodal-close:hover{border-color:var(--gold); color:var(--gold-soft);}
+  @media (max-width:560px){ .vmodal{padding:12px;} .vmodal-frame{height:auto; width:88vw; max-height:80vh;} }
 </style>
 <style id="motion-plus">
 /* ===================== MOTION+ layer ===================== */
@@ -3014,6 +3024,18 @@ window.PACKAGING_PROJECTS = [
 </script>
 <script>
 (function(){
+  var vm=document.createElement('div'); vm.className='vmodal'; vm.setAttribute('role','dialog'); vm.setAttribute('aria-modal','true'); vm.setAttribute('aria-hidden','true');
+  vm.innerHTML='<div class="vmodal-box"><div class="vmodal-frame"></div><p class="vmodal-title"></p></div><button class="vmodal-close" type="button" aria-label="Close video">&times;</button>';
+  document.body.appendChild(vm);
+  var frame=vm.querySelector('.vmodal-frame'), ttl=vm.querySelector('.vmodal-title');
+  function closeP(){ vm.classList.remove('open'); vm.setAttribute('aria-hidden','true'); frame.innerHTML=''; document.body.classList.remove('lb-lock'); }
+  window.openPlayer=function(src,title,wide){
+    frame.className='vmodal-frame'+(wide?' wide':'');
+    frame.innerHTML='<iframe src="'+src+'" title="'+title.replace(/"/g,'&quot;')+'" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+    ttl.textContent=title; vm.classList.add('open'); vm.setAttribute('aria-hidden','false'); document.body.classList.add('lb-lock');
+  };
+  vm.addEventListener('click',function(e){ if(e.target===vm||e.target.classList.contains('vmodal-close')) closeP(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&vm.classList.contains('open')) closeP(); });
   document.querySelectorAll('.video-embed iframe').forEach(function(f){
     var src=f.getAttribute('src')||''; var m=src.match(/\/file\/d\/([^\/]+)\//); if(!m) return;
     var id=m[1], title=f.getAttribute('title')||'Video';
@@ -3021,10 +3043,8 @@ window.PACKAGING_PROJECTS = [
     b.innerHTML='<img loading="lazy" decoding="async" alt="" src="https://drive.google.com/thumbnail?id='+id+'&sz=w800"><span class="v-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
     var img=b.querySelector('img'); img.onerror=function(){ img.remove(); };
     f.parentNode.replaceChild(b,f);
-    b.addEventListener('click',function(){
-      var nf=document.createElement('iframe'); nf.src=src; nf.title=title; nf.setAttribute('allow','autoplay; fullscreen'); nf.setAttribute('allowfullscreen','');
-      b.parentNode.replaceChild(nf,b);
-    });
+    var wide=f.parentNode.classList.contains('is-wide');
+    b.addEventListener('click',function(){ openPlayer(src,title,wide); });
   });
 })();
 </script>
