@@ -913,6 +913,14 @@
   .bxm-nextcase b{font-family:'Fraunces',serif; font-size:1.6rem; font-weight:600; color:var(--ink);}
   .bxm-nextcase i{margin-left:auto; font-style:normal; font-size:1.6rem; color:var(--gold);}
   @media (max-width:720px){ .bx-grid{grid-template-columns:1fr; gap:28px;} .bx-view{opacity:1; transform:none; font-size:.78rem; padding:7px 12px;} .bxm-body{padding:28px 0 56px;} .bxm-bar{padding:10px 14px; gap:10px;} .bxm-btn{width:38px; height:38px;} .bxm-nextcase{padding:20px;} .bxm-nextcase b{font-size:1.2rem;} }
+  .home-work .more-wrap{display:flex; gap:12px; justify-content:center; flex-wrap:wrap;}
+  .home-work .more-btn{text-decoration:none; display:inline-block;}
+  .avail{display:inline-flex; align-items:center; gap:10px; margin:0 0 28px; padding:8px 16px; border:1px solid var(--line); border-radius:999px; color:var(--ink); font-size:.9rem;}
+  .avail-dot{width:9px; height:9px; border-radius:50%; background:#3ecf6e; box-shadow:0 0 0 0 rgba(62,207,110,.6); animation:availPulse 2s infinite;}
+  @keyframes availPulse{0%{box-shadow:0 0 0 0 rgba(62,207,110,.55);}70%{box-shadow:0 0 0 10px rgba(62,207,110,0);}100%{box-shadow:0 0 0 0 rgba(62,207,110,0);}}
+  .filter-btn .tab-count{display:inline-block; margin-left:7px; padding:1px 7px; border-radius:999px; background:rgba(255,255,255,.08); font-size:.72em; opacity:.85;}
+  .filter-btn.active .tab-count{background:rgba(18,18,20,.18);}
+  @media (max-width:560px){ .avail{font-size:.78rem; padding:7px 12px;} }
 </style>
 <style id="motion-plus">
 /* ===================== MOTION+ layer ===================== */
@@ -1072,6 +1080,38 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
         <span class="explore-body"><span class="explore-kicker">55 edits</span><h3>Videos</h3><p>Promotional and brand video edits, motion and campaign films.</p><span class="explore-go">Watch videos <svg class="go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
     </div>
+  </div>
+</section>
+<section id="selected-home" class="home-work">
+  <div class="wrap">
+    <div class="section-head reveal"><h2 class="section-title">Selected Work</h2><p class="section-note">A few highlights from campaigns for brands in Saudi Arabia, the Gulf and Egypt.</p></div>
+    <div class="design-grid">
+      <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/59ba5abccc0b.webp" alt="Kabsat Suwailem — Kabsa With a Different Presence">
+              <div class="design-caption"><div class="brand">Kabsat Suwailem</div><div class="title">Kabsa With a Different Presence</div></div>
+            </div>
+      <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/660b23b0f9e8.webp" alt="Al Thamal Medical Center — eye campaign: Your Eyes Are the First Line of Defense">
+              <div class="design-caption"><div class="brand">Al Thamal Medical Center</div><div class="title">Your Eyes Are the First Line of Defense</div></div>
+            </div>
+      <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/8e2e2dddc405.webp" alt="Hot Chicken — Crunch, The Proper Way">
+              <div class="design-caption"><div class="brand">Hot Chicken</div><div class="title">Crunch, The Proper Way</div></div>
+            </div>
+      <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/c08c06d598a8.webp" alt="Double Check Car Services — Quality You Deserve, Price That Fits">
+              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Quality You Deserve, Price That Fits</div></div>
+            </div>
+      <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/50efe9b5cd16.webp" alt="Al Thamal Medical Center — eye campaign: Keep Your Eyes on the Throne">
+              <div class="design-caption"><div class="brand">Al Thamal Medical Center</div><div class="title">Keep Your Eyes on the Throne</div></div>
+            </div>
+      <div class="design-card reveal">
+              <img loading="lazy" decoding="async" src="images/a503f111356f.webp" alt="United Tour Services — your heart beat you to Mecca">
+              <div class="design-caption"><div class="brand">United Tour Services</div><div class="title">Curtain Reveal — Clock Tower</div></div>
+            </div>
+    </div>
+    <div class="more-wrap"><a class="more-btn" href="#designs">View all social media work &#8594;</a> <a class="more-btn" href="#videos">Watch videos &#8594;</a></div>
   </div>
 </section>
 <section id="about">
@@ -2588,6 +2628,7 @@ window.PACKAGING_PROJECTS = [
 
 <footer id="contact">
   <div class="wrap">
+    <p class="avail reveal"><span class="avail-dot"></span>Open to full-time roles in Saudi Arabia &amp; the UAE — remote or on-site</p>
     <h2 class="contact-title reveal">Have a brand<br>that needs<br><a href="mailto:ms8454190@gmail.com">a direction?</a></h2>
     <div class="hero-links">
       <a class="pill solid" href="https://wa.me/201150653577" target="_blank" rel="noopener">WhatsApp</a>
@@ -2750,6 +2791,9 @@ window.PACKAGING_PROJECTS = [
     blocks.forEach(function(c){c.hidden=(c.getAttribute('data-category')!==b.getAttribute('data-tab'));});
   });});
 
+
+  /* design counts on the industry tabs */
+  tabs.forEach(function(t){ var blk=document.querySelector('.design-panel .category-block[data-category="'+t.getAttribute('data-tab')+'"]'); if(!blk||t.getAttribute('data-tab')==='selected') return; var n=blk.querySelectorAll('.design-card, .poster-card').length; var sp=document.createElement('span'); sp.className='tab-count'; sp.textContent=n; t.appendChild(sp); });
   /* show the first 12 designs per category, the rest behind a button */
   blocks.forEach(function(c){
     if(c.getAttribute('data-category')==='selected') return;
