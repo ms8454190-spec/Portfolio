@@ -812,6 +812,27 @@
   }
   [data-section][hidden]{display:none !important;}
   @media (max-width:560px){ .section-title.title-with-icon{display:block; font-size:1.8rem; line-height:1.25;} .title-with-icon .title-icon{display:inline-flex; vertical-align:middle; margin-right:10px;} }
+  @media (max-width:640px){
+    #designTabs{flex-wrap:wrap !important; overflow:visible !important; gap:8px; padding-bottom:0;}
+    #designTabs .filter-btn{flex:0 0 auto; padding:8px 14px; font-size:.8rem;}
+  }
+  @media (max-width:560px){ .design-grid .design-caption .title{font-size:.8rem !important;} }
+  html,body{overflow-x:clip;}
+  @media (min-width:981px){ .partner:last-child:nth-child(5n+1){grid-column:1/-1;} }
+  @media (min-width:561px) and (max-width:980px){ .partner:last-child:nth-child(3n+1){grid-column:1/-1;} }
+  @media (max-width:560px){ .partner:last-child:nth-child(odd){grid-column:1/-1;} }
+  .video-archive{display:flex; align-items:center; gap:24px; margin-top:44px; padding:32px 36px; border:1px solid var(--line); border-radius:16px; text-decoration:none; color:var(--ink); background:linear-gradient(120deg, rgba(199,151,62,.10), rgba(199,151,62,0) 55%), var(--bg-soft); transition:border-color .3s, transform .3s;}
+  .video-archive:hover{border-color:var(--gold); transform:translateY(-2px);}
+  .va-icon{flex:0 0 auto; width:60px; height:60px; border-radius:14px; border:1px solid var(--gold); color:var(--gold-soft); display:flex; align-items:center; justify-content:center;}
+  .va-icon svg{width:28px; height:28px;}
+  .va-body{flex:1; display:flex; flex-direction:column; gap:4px; min-width:0;}
+  .va-kicker{font-family:'Archivo',sans-serif; font-weight:700; font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold);}
+  .va-title{font-family:'Fraunces',serif; font-weight:600; font-size:1.5rem; line-height:1.2;}
+  .va-note{color:var(--ink-dim); font-size:.92rem;}
+  .va-btn{flex:0 0 auto; display:inline-flex; align-items:center; gap:8px; padding:12px 22px; border-radius:999px; background:var(--gold); color:#121214; font-weight:600; font-size:.9rem; transition:background .2s;}
+  .va-btn svg{width:16px; height:16px;}
+  .video-archive:hover .va-btn{background:var(--gold-soft);}
+  @media (max-width:640px){ .video-archive{flex-direction:column; align-items:flex-start; gap:16px; padding:24px;} .va-btn{align-self:stretch; justify-content:center;} }
 </style>
 <style id="motion-plus">
 /* ===================== MOTION+ layer ===================== */
@@ -1438,10 +1459,11 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
         </div>
       </div>
       <div class="more-wrap"><button class="more-btn" id="moreVideos" type="button">Show more videos <span id="moreCount">(30)</span></button></div>
-      <div class="video-folder reveal">
-        <iframe src="https://drive.google.com/embeddedfolderview?id=1z-SuZzWp-WsLbJzwmOAj6-BeWMe5ZULv#grid" loading="lazy" title="More video edits — Google Drive folder"></iframe>
-        <div class="video-info"><div><p class="video-title">More video edits</p><p class="video-meta">Updates automatically as new videos are added</p></div><a class="video-open" href="https://drive.google.com/drive/folders/1z-SuZzWp-WsLbJzwmOAj6-BeWMe5ZULv" target="_blank" rel="noopener">Open folder &#8599;</a></div>
-      </div>
+      <a class="video-archive reveal" href="https://drive.google.com/drive/folders/1z-SuZzWp-WsLbJzwmOAj6-BeWMe5ZULv" target="_blank" rel="noopener">
+        <span class="va-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg></span>
+        <span class="va-body"><span class="va-kicker">Full archive</span><span class="va-title">More video edits</span><span class="va-note">Reels, ads and promos for more brands. The folder is updated as new projects are added.</span></span>
+        <span class="va-btn">Open the archive <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+      </a>
       
     </div>
   </section>
