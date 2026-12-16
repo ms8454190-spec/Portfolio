@@ -833,6 +833,17 @@
   .va-btn svg{width:16px; height:16px;}
   .video-archive:hover .va-btn{background:var(--gold-soft);}
   @media (max-width:640px){ .video-archive{flex-direction:column; align-items:flex-start; gap:16px; padding:24px;} .va-btn{align-self:stretch; justify-content:center;} }
+  /* videos keep their real shape: stories 9:16, landscape 16:9 */
+  .video-embed{aspect-ratio:9/16;}
+  .video-embed.is-wide{aspect-ratio:16/9;}
+  .video-grid{grid-template-columns:repeat(4, 1fr); align-items:start;}
+  .video-card:has(.is-wide){grid-column:span 2;}
+  .featured-grid{grid-template-columns:repeat(4, 1fr); align-items:start;}
+  .featured-grid .video-card:last-child:nth-child(odd){grid-column:auto; width:auto; justify-self:stretch;}
+  .featured-grid .video-title{font-size:1rem;}
+  @media (max-width:1100px){ .video-grid,.featured-grid{grid-template-columns:repeat(3, 1fr);} }
+  @media (max-width:820px){ .video-grid,.featured-grid{grid-template-columns:repeat(2, 1fr); gap:12px;} }
+  @media (max-width:560px){ .video-grid,.featured-grid{grid-template-columns:repeat(2, 1fr); gap:10px;} .video-card,.featured-grid .video-card{padding:8px; gap:8px;} .video-info{padding:0 2px 4px; flex-direction:column; gap:4px;} .video-title{font-size:.85rem !important;} .video-meta{font-size:.72rem;} .video-card:has(.is-wide){grid-column:1/-1;} }
 </style>
 <style id="motion-plus">
 /* ===================== MOTION+ layer ===================== */
@@ -1402,7 +1413,7 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
           <div class="video-info"><div><p class="video-title">Services Showcase</p><p class="video-meta">Video edit</p></div><a class="video-open" href="https://drive.google.com/file/d/1Yf4v_SIWKvirI9XBa8nXaNWt1wzNFHqU/view" target="_blank" rel="noopener">Drive &#8599;</a></div>
         </div>
         <div class="video-card reveal" hidden data-more>
-          <div class="video-embed"><iframe src="https://drive.google.com/file/d/1H94KJq1rYgo0dzyK6d8v0xztQcSJw73g/preview" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="Molto Premium"></iframe></div>
+          <div class="video-embed is-wide"><iframe src="https://drive.google.com/file/d/1H94KJq1rYgo0dzyK6d8v0xztQcSJw73g/preview" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="Molto Premium"></iframe></div>
           <div class="video-info"><div><p class="video-title">Molto Premium</p><p class="video-meta">TV / video commercial</p></div><a class="video-open" href="https://drive.google.com/file/d/1H94KJq1rYgo0dzyK6d8v0xztQcSJw73g/view" target="_blank" rel="noopener">Drive &#8599;</a></div>
         </div>
         <div class="video-card reveal" hidden data-more>
