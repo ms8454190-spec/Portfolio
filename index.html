@@ -3031,7 +3031,8 @@ window.PACKAGING_PROJECTS = [
   function closeP(){ vm.classList.remove('open'); vm.setAttribute('aria-hidden','true'); frame.innerHTML=''; document.body.classList.remove('lb-lock'); }
   window.openPlayer=function(src,title,wide){
     frame.className='vmodal-frame'+(wide?' wide':'');
-    frame.innerHTML='<iframe src="'+src+'" title="'+title.replace(/"/g,'&quot;')+'" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+    var q=src+(src.indexOf('?')<0?'?':'&')+'vq=hd1080&hd=1';
+    frame.innerHTML='<iframe src="'+q+'" title="'+title.replace(/"/g,'&quot;')+'" allow="autoplay; fullscreen" allowfullscreen></iframe>';
     ttl.textContent=title; vm.classList.add('open'); vm.setAttribute('aria-hidden','false'); document.body.classList.add('lb-lock');
   };
   vm.addEventListener('click',function(e){ if(e.target===vm||e.target.classList.contains('vmodal-close')) closeP(); });
