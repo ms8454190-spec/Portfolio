@@ -760,9 +760,9 @@
   @media (max-width:980px){ .story-grid{grid-template-columns:repeat(3,1fr);} }
   @media (max-width:560px){ .story-grid{grid-template-columns:repeat(2,1fr);} }
   /* ---------- BRANDING (case studies) ---------- */
-  #branding .bx-intro{display:grid; grid-template-columns:1.2fr 1fr; gap:40px; align-items:end; margin-bottom:56px;}
-  #branding .bx-lede{font-family:'Fraunces', serif; font-size:clamp(1.25rem,2.2vw,1.6rem); line-height:1.45; color:var(--ink); margin:0;}
-  #branding .bx-lede em{color:var(--gold-soft); font-style:italic;}
+  .bx-intro{max-width:760px; margin-bottom:48px;}
+  .bx-lede{font-family:'Fraunces', serif; font-size:clamp(1.25rem,2.2vw,1.6rem); line-height:1.45; color:var(--ink); margin:0;}
+  .bx-lede em{color:var(--gold-soft); font-style:italic;}
   .bx-index{display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-end;}
   .bx-index a{border:1px solid var(--line); border-radius:999px; padding:8px 16px; color:var(--ink-dim); text-decoration:none; font-size:.85rem; transition:border-color .2s,color .2s;}
   .bx-index a:hover{border-color:var(--gold); color:var(--gold-soft);}
@@ -814,7 +814,6 @@
   .bx-empty{border:1px dashed var(--line); border-radius:14px; padding:80px 24px; text-align:center; color:var(--ink-dim);}
   .bx-empty b{display:block; font-family:'Fraunces',serif; font-size:1.5rem; color:var(--ink); font-weight:500; margin-bottom:8px;}
   @media (max-width:900px){
-    #branding .bx-intro{grid-template-columns:1fr; gap:24px;}
     .bx-index{justify-content:flex-start;}
     .bcase-head{grid-template-columns:1fr;}
     .bcase-row{grid-template-columns:1fr;}
@@ -882,6 +881,38 @@
   .vmodal-close:hover{border-color:var(--gold); color:var(--gold-soft);}
   @media (max-width:560px){ .vmodal{padding:12px;} .vmodal-frame{height:auto; width:88vw; max-height:80vh;} }
   .vmodal-frame video{position:absolute; inset:0; width:100%; height:100%; background:#000; object-fit:contain;}
+  /* branding / packaging project grid + case-study viewer */
+  .bx-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:24px;}
+  .bx-card{all:unset; box-sizing:border-box; cursor:pointer; display:flex; flex-direction:column; gap:14px;}
+  .bx-media{position:relative; display:block; aspect-ratio:4/3; border-radius:14px; overflow:hidden; background:var(--bg-soft); box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);}
+  .bx-media > img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .9s cubic-bezier(.2,.7,.2,1), filter .4s;}
+  .bx-logo{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; padding:18%;}
+  .bx-logo img{max-width:100%; max-height:100%; object-fit:contain;}
+  .bx-view{position:absolute; left:16px; bottom:16px; padding:9px 16px; border-radius:999px; background:var(--gold); color:#121214; font-weight:600; font-size:.85rem; opacity:0; transform:translateY(8px); transition:opacity .3s, transform .3s;}
+  .bx-card:hover .bx-media > img, .bx-card:focus-visible .bx-media > img{transform:scale(1.04); filter:brightness(.85);}
+  .bx-card:hover .bx-view, .bx-card:focus-visible .bx-view{opacity:1; transform:none;}
+  .bx-card:focus-visible .bx-media{outline:2px solid var(--gold); outline-offset:3px;}
+  .bx-meta{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;}
+  .bx-num{font-family:'Archivo',sans-serif; font-weight:800; font-size:.75rem; letter-spacing:.14em; color:var(--gold);}
+  .bx-name{font-family:'Fraunces',serif; font-weight:600; font-size:1.45rem; color:var(--ink);}
+  .bx-sub{color:var(--ink-dim); font-size:.88rem; margin-left:auto;}
+  .bxm{position:fixed; inset:0; z-index:85; background:var(--bg); display:flex; flex-direction:column; opacity:0; visibility:hidden; transform:translateY(16px); transition:opacity .35s, transform .35s, visibility .35s;}
+  .bxm.open{opacity:1; visibility:visible; transform:none;}
+  .bxm-bar{flex:0 0 auto; display:flex; align-items:center; gap:14px; padding:12px 20px; border-bottom:1px solid var(--line); background:rgba(18,18,20,.92); backdrop-filter:blur(8px);}
+  .bxm-title{font-family:'Fraunces',serif; font-weight:600; font-size:1.05rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .bxm-count{color:var(--ink-dim); font-size:.82rem; margin-left:auto;}
+  .bxm-nav{display:flex; gap:8px;}
+  .bxm-btn{width:42px; height:42px; border-radius:50%; border:1px solid var(--line); background:transparent; color:var(--ink); font-size:1.2rem; cursor:pointer; flex:0 0 auto; transition:border-color .2s, color .2s;}
+  .bxm-btn:hover{border-color:var(--gold); color:var(--gold-soft);}
+  .bxm-close{font-size:1.6rem;}
+  .bxm-body{flex:1; overflow-y:auto; -webkit-overflow-scrolling:touch; padding:48px 0 72px;}
+  .bxm-body .bcase{border-bottom:0; margin-bottom:0; padding-bottom:0;}
+  .bxm-nextcase{all:unset; box-sizing:border-box; cursor:pointer; display:flex; align-items:center; gap:16px; width:100%; margin-top:64px; padding:28px 32px; border:1px solid var(--line); border-radius:16px; transition:border-color .3s;}
+  .bxm-nextcase:hover{border-color:var(--gold);}
+  .bxm-nextcase span{color:var(--ink-dim); font-size:.8rem; letter-spacing:.14em; text-transform:uppercase;}
+  .bxm-nextcase b{font-family:'Fraunces',serif; font-size:1.6rem; font-weight:600; color:var(--ink);}
+  .bxm-nextcase i{margin-left:auto; font-style:normal; font-size:1.6rem; color:var(--gold);}
+  @media (max-width:720px){ .bx-grid{grid-template-columns:1fr; gap:28px;} .bx-view{opacity:1; transform:none; font-size:.78rem; padding:7px 12px;} .bxm-body{padding:28px 0 56px;} .bxm-bar{padding:10px 14px; gap:10px;} .bxm-btn{width:38px; height:38px;} .bxm-nextcase{padding:20px;} .bxm-nextcase b{font-size:1.2rem;} }
 </style>
 <style id="motion-plus">
 /* ===================== MOTION+ layer ===================== */
@@ -2447,17 +2478,8 @@ window.PACKAGING_PROJECTS = [
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function lum(hex){var h=String(hex).replace('#','');if(h.length===3)h=h.replace(/./g,'$&$&');var r=parseInt(h.substr(0,2),16)/255,g=parseInt(h.substr(2,2),16)/255,b=parseInt(h.substr(4,2),16)/255;return 0.2126*r+0.7152*g+0.0722*b;}
-  function render(list, casesId, indexId, kind){
-    var box=document.getElementById(casesId), idx=document.getElementById(indexId);
-    if(!list.length){
-      box.innerHTML='<div class="bx-empty"><b>New '+kind+' projects coming soon</b>Selected case studies are being prepared.</div>';
-      document.querySelectorAll('[data-section="'+kind+'"]').forEach(function(el){el.hidden=true;});
-      return;
-    }
-    var out='', nav='';
-    list.forEach(function(p,i){
+  function caseHTML(p,i,kind){
       var n=('0'+(i+1)).slice(-2), slug=p.slug||(kind+'-'+n), nm=esc(p.name);
-      nav+='<a href="#'+esc(slug)+'"><span>'+n+'</span>'+nm+'</a>';
       var meta='';
       [['Client',p.client],['Industry',p.industry],['Year',p.year]].forEach(function(m){if(m[1])meta+='<div><dt>'+m[0]+'</dt><dd>'+esc(m[1])+'</dd></div>';});
       var h='<article class="bcase" id="'+esc(slug)+'">';
@@ -2488,9 +2510,46 @@ window.PACKAGING_PROJECTS = [
         h+='<div class="bcase-gallery">'+p.gallery.map(function(g){return '<figure class="reveal'+(g.wide?' wide':'')+'"><img loading="lazy" decoding="async" src="'+esc(g.src)+'" alt="'+nm+(g.caption?' — '+esc(g.caption):'')+'"><span class="brand">'+nm+'</span>'+(g.caption?'<figcaption class="title">'+esc(g.caption)+'</figcaption>':'')+'</figure>';}).join('')+'</div>';
       }
       h+='</article>';
-      out+=h;
+      return h;
+  }
+  /* full-screen case-study viewer */
+  var M=document.createElement('div'); M.className='bxm'; M.setAttribute('role','dialog'); M.setAttribute('aria-modal','true'); M.setAttribute('aria-hidden','true');
+  M.innerHTML='<div class="bxm-bar"><button class="bxm-btn bxm-close" type="button" aria-label="Close">&times;</button><span class="bxm-title"></span><span class="bxm-count"></span><span class="bxm-nav"><button class="bxm-btn bxm-prev" type="button" aria-label="Previous project">&#8592;</button><button class="bxm-btn bxm-next" type="button" aria-label="Next project">&#8594;</button></span></div><div class="bxm-body"><div class="wrap bxm-inner"></div></div>';
+  document.body.appendChild(M);
+  var cur=null;
+  function show(set,i){
+    var list=set.list, p=list[i]; cur={set:set,i:i};
+    M.querySelector('.bxm-inner').innerHTML=caseHTML(p,i,set.kind)+(list.length>1?'<button class="bxm-nextcase" type="button"><span>Next project</span><b>'+esc(list[(i+1)%list.length].name)+'</b><i>&#8594;</i></button>':'');
+    M.querySelector('.bxm-inner').querySelectorAll('.reveal').forEach(function(e){e.classList.remove('reveal');});
+    M.querySelector('.bxm-title').textContent=p.name; M.querySelector('.bxm-count').textContent=(i+1)+' / '+list.length;
+    M.querySelector('.bxm-nav').style.display=list.length>1?'':'none';
+    var nx=M.querySelector('.bxm-nextcase'); if(nx) nx.onclick=function(){go(1);};
+    M.querySelector('.bxm-body').scrollTop=0;
+    M.classList.add('open'); M.setAttribute('aria-hidden','false'); document.body.classList.add('lb-lock');
+  }
+  function go(d){ if(!cur) return; var L=cur.set.list.length; show(cur.set,(cur.i+d+L)%L); }
+  function close(){ M.classList.remove('open'); M.setAttribute('aria-hidden','true'); document.body.classList.remove('lb-lock'); cur=null; }
+  M.querySelector('.bxm-close').onclick=close; M.querySelector('.bxm-prev').onclick=function(){go(-1);}; M.querySelector('.bxm-next').onclick=function(){go(1);};
+  document.addEventListener('keydown',function(e){ if(!cur||document.getElementById('lightbox').classList.contains('open')) return; if(e.key==='Escape') close(); if(e.key==='ArrowRight') go(1); if(e.key==='ArrowLeft') go(-1); });
+  var sets={};
+  function render(list, casesId, indexId, kind){
+    var box=document.getElementById(casesId), idx=document.getElementById(indexId);
+    if(idx) idx.parentNode.removeChild(idx);
+    if(!list.length){
+      box.innerHTML='<div class="bx-empty"><b>New '+kind+' projects coming soon</b>Selected case studies are being prepared.</div>';
+      document.querySelectorAll('[data-section="'+kind+'"]').forEach(function(el){el.hidden=true;});
+      return;
+    }
+    var set={list:list,kind:kind}; sets[kind]=set;
+    var out='<div class="bx-grid">';
+    list.forEach(function(p,i){
+      var n=('0'+(i+1)).slice(-2), nm=esc(p.name);
+      var media=p.cover?'<img loading="lazy" decoding="async" src="'+esc(p.cover)+'" alt="'+nm+'">':(p.logo?'<span class="bx-logo" style="background:'+esc(p.logoBg||'#f3efe8')+'"><img loading="lazy" decoding="async" src="'+esc(p.logoAlt||p.logo)+'" alt="'+nm+' logo"></span>':'');
+      var sub=[p.industry,p.year].filter(Boolean).map(esc).join(' · ');
+      out+='<button type="button" class="bx-card reveal" data-kind="'+kind+'" data-i="'+i+'"><span class="bx-media">'+media+'<span class="bx-view">View case study &#8594;</span></span><span class="bx-meta"><span class="bx-num">'+n+'</span><span class="bx-name">'+nm+'</span>'+(sub?'<span class="bx-sub">'+sub+'</span>':'')+'</span></button>';
     });
-    box.innerHTML=out; idx.innerHTML=nav;
+    box.innerHTML=out+'</div>';
+    box.querySelectorAll('.bx-card').forEach(function(c){ c.addEventListener('click',function(){ show(sets[c.getAttribute('data-kind')],+c.getAttribute('data-i')); }); });
   }
   render(window.BRANDING_PROJECTS,'brandingCases','brandingIndex','branding');
   render(window.PACKAGING_PROJECTS,'packagingCases','packagingIndex','packaging');
