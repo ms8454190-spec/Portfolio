@@ -3038,12 +3038,11 @@ window.PACKAGING_PROJECTS = [
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&vm.classList.contains('open')) closeP(); });
   document.querySelectorAll('.video-embed iframe').forEach(function(f){
     var src=f.getAttribute('src')||''; var m=src.match(/\/file\/d\/([^\/]+)\//); if(!m) return;
-    var id=m[1], title=f.getAttribute('title')||'Video';
+    var id=m[1], title=f.getAttribute('title')||'Video', wide=f.parentNode.classList.contains('is-wide');
     var b=document.createElement('button'); b.type='button'; b.className='v-poster'; b.setAttribute('aria-label','Play '+title);
     b.innerHTML='<img loading="lazy" decoding="async" alt="" src="https://drive.google.com/thumbnail?id='+id+'&sz=w800"><span class="v-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
     var img=b.querySelector('img'); img.onerror=function(){ img.remove(); };
     f.parentNode.replaceChild(b,f);
-    var wide=f.parentNode.classList.contains('is-wide');
     b.addEventListener('click',function(){ openPlayer(src,title,wide); });
   });
 })();
