@@ -2535,6 +2535,32 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
    }
    ===================================================================== */
 window.BRANDING_PROJECTS = [
+  {
+    slug: "thobe",
+    name: "THOBE | ثوب",
+    tagline: "A Saudi fashion identity where heritage meets contemporary elegance.",
+    industry: "Fashion", year: "2026", client: "THOBE",
+    story: "THOBE brings together Saudi authenticity and modern elegance. The Arabic wordmark is drawn as a flowing, distinctive letterform with details inspired by traditional Saudi patterns and embroidery, paired with a classic serif English name that gives the brand a local and global presence. A deep maroon and soft cream palette carries the identity across packaging, retail and campaign imagery.",
+    services: ["Logo design", "Visual identity", "Packaging", "Retail signage", "Campaign visuals"],
+    cover: "images/thobe-cover.webp",
+    card: "images/thobe-card.webp",
+    logo: "images/thobe-logo-maroon.webp",
+    logoAlt: "images/thobe-logo-cream.webp",
+    logoBg: "#6C2D2E",
+    colors: [{hex:"#6C2D2E", name:"Thobe Maroon"}, {hex:"#F2E3D2", name:"Cream"}, {hex:"#D8BC97", name:"Desert Sand"}, {hex:"#1E1416", name:"Night"}],
+    fonts: [{name:"Custom Arabic lettering", use:"ثوب wordmark"}, {name:"Classic serif", use:"THOBE wordmark"}],
+    gallery: [
+      {src:"images/thobe-poster-dunes.webp", caption:"Campaign — Dunes"},
+      {src:"images/thobe-poster-portrait.webp", caption:"Campaign — Portrait"},
+      {src:"images/thobe-poster-camel.webp", caption:"Campaign — Heritage"},
+      {src:"images/thobe-poster-falcon.webp", caption:"Campaign — Falcon"},
+      {src:"images/thobe-storefront.webp", caption:"Storefront signage", wide:true},
+      {src:"images/thobe-bag.webp", caption:"Shopping bag"},
+      {src:"images/thobe-box.webp", caption:"Gift box"},
+      {src:"images/thobe-tag.webp", caption:"Hang tag"},
+      {src:"images/thobe-garment-bag.webp", caption:"Garment bag"}
+    ]
+  }
 ];
 window.PACKAGING_PROJECTS = [
 ];
@@ -2607,7 +2633,7 @@ window.PACKAGING_PROJECTS = [
     var out='<div class="bx-grid">';
     list.forEach(function(p,i){
       var n=('0'+(i+1)).slice(-2), nm=esc(p.name);
-      var media=p.cover?'<img loading="lazy" decoding="async" src="'+esc(p.cover)+'" alt="'+nm+'">':(p.logo?'<span class="bx-logo" style="background:'+esc(p.logoBg||'#f3efe8')+'"><img loading="lazy" decoding="async" src="'+esc(p.logoAlt||p.logo)+'" alt="'+nm+' logo"></span>':'');
+      var media=(p.card||p.cover)?'<img loading="lazy" decoding="async" src="'+esc(p.card||p.cover)+'" alt="'+nm+'">':(p.logo?'<span class="bx-logo" style="background:'+esc(p.logoBg||'#f3efe8')+'"><img loading="lazy" decoding="async" src="'+esc(p.logoAlt||p.logo)+'" alt="'+nm+' logo"></span>':'');
       var sub=[p.industry,p.year].filter(Boolean).map(esc).join(' · ');
       out+='<button type="button" class="bx-card reveal" data-kind="'+kind+'" data-i="'+i+'"><span class="bx-media">'+media+'<span class="bx-view">View case study &#8594;</span></span><span class="bx-meta"><span class="bx-num">'+n+'</span><span class="bx-name">'+nm+'</span>'+(sub?'<span class="bx-sub">'+sub+'</span>':'')+'</span></button>';
     });
