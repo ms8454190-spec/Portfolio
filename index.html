@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Mahmoud Samy, Senior Graphic Designer &amp; Video Editor. Brand campaigns, social media design and motion content for brands in Saudi Arabia, the Gulf and Egypt.">
-<meta name="theme-color" content="#121214">
+<meta name="theme-color" content="#050507">
 <link rel="canonical" href="https://ms8454190-spec.github.io/Portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mahmoud Samy Portfolio">
@@ -24,17 +24,17 @@
 <title>Mahmoud Samy — Senior Graphic Designer &amp; Video Editor</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Archivo:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg: #121214;
-    --bg-soft: #17171a;
-    --surface: #1c1c20;
-    --line: #2b2b30;
-    --ink: #ece8e1;
-    --ink-dim: #9c978d;
-    --gold: #c7973e;
-    --gold-soft: #e0b768;
+    --bg: #050507;
+    --bg-soft: #0A0B12;
+    --surface: #12131A;
+    --line: rgba(255,255,255,0.14);
+    --ink: #FFFFFF;
+    --ink-dim: #C4C6D2;
+    --gold: #C8FF2E;
+    --gold-soft: #DFFF6B;
     --sage: #6b8266;
     padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -63,7 +63,7 @@
   header.site-nav{
     position:sticky; top:0; z-index:40;
     top: env(safe-area-inset-top, 0px);
-    background: rgba(18,18,20,0.86);
+    background: rgba(5,5,7,0.86);
     backdrop-filter: blur(10px);
     border-bottom:1px solid var(--line);
   }
@@ -517,13 +517,13 @@
   .nav-mark{display:inline-flex; align-items:center; gap:12px; text-transform:none;}
   .nav-photo{
     width:42px; height:42px; border-radius:50%; object-fit:cover; flex:none;
-    padding:2px; border:1.5px solid var(--gold, #c7973e); background:transparent;
+    padding:2px; border:1.5px solid var(--gold, #C8FF2E); background:transparent;
     transition:transform .4s ease;
   }
   .nav-mark:hover .nav-photo{transform:rotate(-4deg);}
   .nav-id{display:flex; flex-direction:column; line-height:1.05;}
   .nav-name{font-family:'Fraunces', serif; font-weight:600; font-size:1.12rem; letter-spacing:.005em; color:var(--ink);}
-  .nav-role{margin-top:4px; font-family:'IBM Plex Sans', sans-serif; font-weight:500; font-size:.6rem; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-soft, #c7973e);}
+  .nav-role{margin-top:4px; font-family:'IBM Plex Sans', sans-serif; font-weight:500; font-size:.6rem; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-soft, #C8FF2E);}
   @media (max-width:640px){
     .nav-mark{gap:8px;}
     .nav-photo{width:34px; height:34px;}
@@ -558,7 +558,7 @@
     #designTabs .filter-btn{flex:0 0 auto; white-space:nowrap;}
   }
 
-  .explore-card{display:flex; align-items:center; gap:24px; padding:30px 30px; border:1px solid var(--line); background:linear-gradient(135deg,rgba(199,151,62,.10),transparent 55%),var(--surface); color:var(--ink); text-decoration:none; transition:border-color .25s, transform .25s;}
+  .explore-card{display:flex; align-items:center; gap:24px; padding:30px 30px; border:1px solid var(--line); background:linear-gradient(135deg,rgba(200,255,46,.10),transparent 55%),var(--surface); color:var(--ink); text-decoration:none; transition:border-color .25s, transform .25s;}
   .explore-card:hover,.explore-card:focus-visible{border-color:var(--gold); transform:translateY(-3px);}
   .explore-icon{flex:0 0 68px; width:68px; height:68px; display:flex; align-items:center; justify-content:center; border:1px solid var(--gold); border-radius:16px; color:var(--gold-soft); transition:background .25s,color .25s;}
   .explore-icon svg{width:30px; height:30px;}
@@ -584,10 +584,10 @@
   .xp-item{position:relative; margin-bottom:20px;}
   .xp-dot{position:absolute; left:-38px; top:28px; width:16px; height:16px; border-radius:50%; background:var(--bg); border:2px solid var(--gold);}
   .xp-item.current .xp-dot{background:var(--gold); animation:xpPulse 2.2s infinite;}
-  @keyframes xpPulse{0%{box-shadow:0 0 0 0 rgba(199,151,62,.55);}70%{box-shadow:0 0 0 12px rgba(199,151,62,0);}100%{box-shadow:0 0 0 0 rgba(199,151,62,0);}}
+  @keyframes xpPulse{0%{box-shadow:0 0 0 0 rgba(200,255,46,.55);}70%{box-shadow:0 0 0 12px rgba(200,255,46,0);}100%{box-shadow:0 0 0 0 rgba(200,255,46,0);}}
   .xp-card{background:var(--surface); border:1px solid var(--line); padding:24px 26px; transition:border-color .25s, transform .25s;}
   .xp-item:hover .xp-card{border-color:var(--gold); transform:translateX(4px);}
-  .xp-item.current .xp-card{background:linear-gradient(135deg,rgba(199,151,62,.10),transparent 60%),var(--surface); border-color:rgba(199,151,62,.5);}
+  .xp-item.current .xp-card{background:linear-gradient(135deg,rgba(200,255,46,.10),transparent 60%),var(--surface); border-color:rgba(200,255,46,.5);}
   .xp-top{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:10px;}
   .xp-date{font-size:.76rem; letter-spacing:.12em; text-transform:uppercase; color:var(--gold-soft);}
   .xp-dur{font-size:.75rem; color:var(--ink-dim); border:1px solid var(--line); border-radius:999px; padding:3px 12px;}
@@ -844,7 +844,7 @@
   @media (min-width:981px){ .partner:last-child:nth-child(5n+1){grid-column:1/-1;} }
   @media (min-width:561px) and (max-width:980px){ .partner:last-child:nth-child(3n+1){grid-column:1/-1;} }
   @media (max-width:560px){ .partner:last-child:nth-child(odd){grid-column:1/-1;} }
-  .video-archive{display:flex; align-items:center; gap:24px; margin-top:44px; padding:32px 36px; border:1px solid var(--line); border-radius:16px; text-decoration:none; color:var(--ink); background:linear-gradient(120deg, rgba(199,151,62,.10), rgba(199,151,62,0) 55%), var(--bg-soft); transition:border-color .3s, transform .3s;}
+  .video-archive{display:flex; align-items:center; gap:24px; margin-top:44px; padding:32px 36px; border:1px solid var(--line); border-radius:16px; text-decoration:none; color:var(--ink); background:linear-gradient(120deg, rgba(200,255,46,.10), rgba(200,255,46,0) 55%), var(--bg-soft); transition:border-color .3s, transform .3s;}
   .video-archive:hover{border-color:var(--gold); transform:translateY(-2px);}
   .va-icon{flex:0 0 auto; width:60px; height:60px; border-radius:14px; border:1px solid var(--gold); color:var(--gold-soft); display:flex; align-items:center; justify-content:center;}
   .va-icon svg{width:28px; height:28px;}
@@ -927,13 +927,71 @@
   .filter-btn .tab-count{display:inline-block; margin-left:7px; padding:1px 7px; border-radius:999px; background:rgba(255,255,255,.08); font-size:.72em; opacity:.85;}
   .filter-btn.active .tab-count{background:rgba(18,18,20,.18);}
   @media (max-width:560px){ .avail{font-size:.78rem; padding:7px 12px;} }
+
+/* ===== BLUE REDESIGN (preview) ===== */
+:root{ --grad: linear-gradient(135deg,#9BD400 0%,#C8FF2E 50%,#DFFF6B 100%); --disp:'Archivo','IBM Plex Sans Arabic',sans-serif; }
+body{ font-family:'IBM Plex Sans','IBM Plex Sans Arabic',Arial,sans-serif; }
+[lang="ar"],[dir="rtl"]{ font-family:'IBM Plex Sans Arabic','IBM Plex Sans',sans-serif; }
+.section-title,.hero-name,.stat b,.testimonial-mark,.featured-label,.bx-lede,h2,h3{ font-family:var(--disp) !important; font-stretch:125%; font-variation-settings:"wdth" 125; }
+.section-title{ font-weight:500 !important; font-size:clamp(2.2rem,4.6vw,3.9rem) !important; line-height:1.05; letter-spacing:-0.02em !important; position:relative; z-index:1; }
+.section-head{ position:relative; }
+.section-head .section-title::before{ content:""; position:absolute; z-index:-1; width:1.45em; height:1.45em; left:-0.5em; top:-0.42em; background:var(--grad); clip-path:polygon(50.0% 0.0%, 54.3% 17.3%, 62.9% 1.7%, 62.6% 19.5%, 75.0% 6.7%, 70.1% 23.8%, 85.4% 14.6%, 76.2% 29.9%, 93.3% 25.0%, 80.5% 37.4%, 98.3% 37.1%, 82.7% 45.7%, 100.0% 50.0%, 82.7% 54.3%, 98.3% 62.9%, 80.5% 62.6%, 93.3% 75.0%, 76.2% 70.1%, 85.4% 85.4%, 70.1% 76.2%, 75.0% 93.3%, 62.6% 80.5%, 62.9% 98.3%, 54.3% 82.7%, 50.0% 100.0%, 45.7% 82.7%, 37.1% 98.3%, 37.4% 80.5%, 25.0% 93.3%, 29.9% 76.2%, 14.6% 85.4%, 23.8% 70.1%, 6.7% 75.0%, 19.5% 62.6%, 1.7% 62.9%, 17.3% 54.3%, 0.0% 50.0%, 17.3% 45.7%, 1.7% 37.1%, 19.5% 37.4%, 6.7% 25.0%, 23.8% 29.9%, 14.6% 14.6%, 29.9% 23.8%, 25.0% 6.7%, 37.4% 19.5%, 37.1% 1.7%, 45.7% 17.3%); opacity:.95; }
+.hero-name{ font-weight:700 !important; font-stretch:125%; letter-spacing:-0.01em; }
+.hero-name em, .hero-name em *{ color:#C8FF2E !important; -webkit-text-fill-color:#C8FF2E; }
+.stat b{ font-weight:500 !important; color:#fff !important; }
+.pill.solid,.filter-btn.active{ background:var(--grad) !important; border-color:#C8FF2E !important; color:#050507 !important; box-shadow:0 8px 30px -8px rgba(200,255,46,.65); }
+.pill{ border-radius:999px !important; transition:transform .2s, background .2s; }
+.pill:hover{ transform:translateY(-2px); }
+.filter-btn:hover{ border-color:#C8FF2E !important; color:#fff !important; }
+/* alternating light sections */
+section.paper{ --bg:#F6F6F2; --bg-soft:#ECECE7; --surface:#FFFFFF; --line:rgba(11,11,16,0.12); --ink:#0B0B10; --ink-dim:#44464F;
+  background:var(--bg) !important; color:var(--ink); }
+section.paper .section-title::before{ background:linear-gradient(135deg,#ECECE7 0%,#D3D6E2 100%); opacity:1; }
+section.paper .stat b{ color:#0B0B10 !important; }
+section.paper .testimonial-card{ box-shadow:0 1px 0 rgba(0,0,0,.04); }
+/* campaign modules */
+.cmods{ display:flex; flex-direction:column; }
+.cmod{ display:flex; flex-direction:column; gap:28px; padding:56px 0; border-top:1px solid var(--line); }
+.cmod:first-child{ border-top:0; padding-top:8px; }
+.cmod-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap; }
+.cmod-head h3{ font-weight:500; font-size:clamp(1.6rem,3vw,2.5rem); line-height:1.1; margin:0; letter-spacing:-0.01em; }
+.cmod-head .tag{ display:inline-block; font-size:.78rem; letter-spacing:.06em; text-transform:uppercase; color:#DFFF6B; margin-bottom:10px; }
+.cmod-head p{ margin:0; color:var(--ink-dim); font-size:1.02rem; max-width:52ch; }
+.cmod-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.cmod-row .ci{ border-radius:14px; overflow:hidden; background:var(--surface); aspect-ratio:4/5; }
+.cmod-row .ci img{ width:100%; height:100%; object-fit:cover; transition:transform .6s cubic-bezier(.2,.7,.2,1); }
+.cmod-row .ci:hover img{ transform:scale(1.04); }
+@media (max-width:640px){ .cmod{padding:40px 0;} .cmod-row{ grid-template-columns:repeat(3,72%); overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:6px; } .cmod-row .ci{scroll-snap-align:start;} }
+.title-with-icon .title-icon{ display:none !important; }
+/* works marquee */
+#works-strip{ padding:96px 0 104px; overflow:hidden; }
+.wstrip{ overflow:hidden; margin-top:8px; -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent); mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent); }
+.wstrip + .wstrip{ margin-top:22px; }
+.wtrack{ display:flex; width:max-content; animation:wmarq 90s linear infinite; padding:12px 0; }
+.wstrip.rev .wtrack{ animation-direction:reverse; animation-duration:110s; }
+.wstrip:hover .wtrack{ animation-play-state:paused; }
+.wcard{ flex:0 0 230px; margin-right:22px; padding:10px; border:1px solid rgba(255,255,255,.2); border-radius:26px; background:#0A0B12; transition:transform .35s, border-color .35s; }
+.wcard:hover{ transform:translateY(-8px) scale(1.03); border-color:#C8FF2E; }
+.wcard .ci{ border-radius:16px; overflow:hidden; aspect-ratio:4/5; background:#12131A; }
+.wcard .ci img{ width:100%; height:100%; object-fit:cover; }
+.wcard .wl{ display:block; font-size:.78rem; color:#C4C6D2; padding:10px 6px 2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+@keyframes wmarq{ from{transform:translateX(0)} to{transform:translateX(-50%)} }
+@media (prefers-reduced-motion:reduce){ .wtrack{animation:none;} }
+@media (max-width:640px){ .wcard{flex-basis:170px; margin-right:14px;} #works-strip{padding:64px 0 72px;} }
+
+
+/* lime tweaks */
+.pill.solid svg{ stroke:#050507 !important; }
+section.paper{ --gold:#5E8A00; --gold-soft:#5E8A00; }
+section.paper .cmod-head .tag{ color:#5E8A00; }
+::selection{ background:#C8FF2E; color:#050507; }
 </style>
 <style id="motion-plus">
 /* ===================== MOTION+ layer ===================== */
 /* Hero ambient gold orbs */
 .hero-text{position:relative; isolation:isolate;}
 .hero-text::before,.hero-text::after{content:""; position:absolute; z-index:-1; border-radius:50%; filter:blur(70px); pointer-events:none; opacity:.55;}
-.hero-text::before{width:340px; height:340px; left:-80px; top:12%; background:radial-gradient(circle,rgba(199,151,62,.35),transparent 70%); animation:orbA 14s ease-in-out infinite alternate;}
+.hero-text::before{width:340px; height:340px; left:-80px; top:12%; background:radial-gradient(circle,rgba(200,255,46,.35),transparent 70%); animation:orbA 14s ease-in-out infinite alternate;}
 .hero-text::after{width:260px; height:260px; right:4%; bottom:8%; background:radial-gradient(circle,rgba(224,183,104,.22),transparent 70%); animation:orbB 18s ease-in-out infinite alternate;}
 @keyframes orbA{to{transform:translate(120px,60px) scale(1.25);}}
 @keyframes orbB{to{transform:translate(-90px,-70px) scale(.85);}}
@@ -969,7 +1027,7 @@
 .xp-item .reveal.in-view,.testimonial-card.reveal.in-view,.stat.reveal.in-view{transform:none;}
 
 /* Timeline line draws itself as you scroll */
-.mx-line{position:absolute; left:-31px; top:0; width:2px; height:var(--mx-lh,0px); background:linear-gradient(var(--gold),rgba(199,151,62,.15)); border-radius:2px; pointer-events:none; transition:height .15s linear;}
+.mx-line{position:absolute; left:-31px; top:0; width:2px; height:var(--mx-lh,0px); background:linear-gradient(var(--gold),rgba(200,255,46,.15)); border-radius:2px; pointer-events:none; transition:height .15s linear;}
 
 /* Shine sweep on design/poster/video cards */
 .design-card,.poster-card,.video-card{--sh:-120%;}
@@ -1091,36 +1149,10 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
 <section id="selected-home" class="home-work">
   <div class="wrap">
     <div class="section-head reveal"><h2 class="section-title">Selected Work</h2><p class="section-note">A few highlights from campaigns for brands in Saudi Arabia, the Gulf and Egypt.</p></div>
-    <div class="design-grid">
-      <div class="design-card reveal">
-              <img loading="lazy" decoding="async" src="images/59ba5abccc0b.webp" alt="Kabsat Suwailem — Kabsa With a Different Presence">
-              <div class="design-caption"><div class="brand">Kabsat Suwailem</div><div class="title">Kabsa With a Different Presence</div></div>
-            </div>
-      <div class="design-card reveal">
-              <img loading="lazy" decoding="async" src="images/660b23b0f9e8.webp" alt="Al Thamal Medical Center — eye campaign: Your Eyes Are the First Line of Defense">
-              <div class="design-caption"><div class="brand">Al Thamal Medical Center</div><div class="title">Your Eyes Are the First Line of Defense</div></div>
-            </div>
-      <div class="design-card reveal">
-              <img loading="lazy" decoding="async" src="images/8e2e2dddc405.webp" alt="Hot Chicken — Crunch, The Proper Way">
-              <div class="design-caption"><div class="brand">Hot Chicken</div><div class="title">Crunch, The Proper Way</div></div>
-            </div>
-      <div class="design-card reveal">
-              <img loading="lazy" decoding="async" src="images/c08c06d598a8.webp" alt="Double Check Car Services — Quality You Deserve, Price That Fits">
-              <div class="design-caption"><div class="brand">Double Check</div><div class="title">Quality You Deserve, Price That Fits</div></div>
-            </div>
-      <div class="design-card reveal">
-              <img loading="lazy" decoding="async" src="images/50efe9b5cd16.webp" alt="Al Thamal Medical Center — eye campaign: Keep Your Eyes on the Throne">
-              <div class="design-caption"><div class="brand">Al Thamal Medical Center</div><div class="title">Keep Your Eyes on the Throne</div></div>
-            </div>
-      <div class="design-card reveal">
-              <img loading="lazy" decoding="async" src="images/cc4d231c7639.webp" alt="Marbya Tours — Umrah programs campaign cover">
-              <div class="design-caption"><div class="brand">Marbya Tours</div><div class="title">Umrah Programs — Campaign Cover</div></div>
-            </div>
-    </div>
-    <div class="more-wrap"><a class="more-btn" href="#designs">View all social media work &#8594;</a> <a class="more-btn" href="#videos">Watch videos &#8594;</a></div>
+    <div class="cmods"><div class="cmod reveal"><div class="cmod-head"><div><span class="tag">Restaurants</span><h3>Kabsat Suwailem</h3></div><p><b style="color:var(--ink);font-weight:600">Kabsa With a Different Presence</b> — Social media campaign for a Saudi kabsa restaurant brand.</p></div><div class="cmod-row"><div class="ci"><img loading="lazy" decoding="async" src="images/59ba5abccc0b.webp" alt="Kabsat Suwailem — Kabsa With a Different Presence"></div><div class="ci"><img loading="lazy" decoding="async" src="images/422d30ffb824.webp" alt="Kabsat Suwailem — Together Around One Table"></div><div class="ci"><img loading="lazy" decoding="async" src="images/de5e4188a564.webp" alt="Kabsat Suwailem — Hunger 1% — After Kabsat Suwailem 100%"></div></div></div><div class="cmod reveal"><div class="cmod-head"><div><span class="tag">Medical</span><h3>Al Thamal Medical Center</h3></div><p><b style="color:var(--ink);font-weight:600">Eye Care Campaign</b> — Awareness and offer posts for an eye clinic, built on one consistent visual system.</p></div><div class="cmod-row"><div class="ci"><img loading="lazy" decoding="async" src="images/660b23b0f9e8.webp" alt="Al Thamal Medical Center — eye campaign: Your Eyes Are the First Line of Defense"></div><div class="ci"><img loading="lazy" decoding="async" src="images/50efe9b5cd16.webp" alt="Al Thamal Medical Center — eye campaign: Keep Your Eyes on the Throne"></div><div class="ci"><img loading="lazy" decoding="async" src="images/b81960e7fe15.webp" alt="Al Thamal Medical Center — eye campaign: Let Your Vision Be the Light"></div></div></div><div class="cmod reveal"><div class="cmod-head"><div><span class="tag">Restaurants</span><h3>Hot Chicken</h3></div><p><b style="color:var(--ink);font-weight:600">Crunch, The Proper Way</b> — Product-led social content for a fried chicken brand.</p></div><div class="cmod-row"><div class="ci"><img loading="lazy" decoding="async" src="images/8e2e2dddc405.webp" alt="Hot Chicken — Crunch, The Proper Way"></div><div class="ci"><img loading="lazy" decoding="async" src="images/3da55e12dea0.webp" alt="Hot Chicken — Inside the Package, Next Level"></div><div class="ci"><img loading="lazy" decoding="async" src="images/4b677491e968.webp" alt="Hot Chicken — one lap and the whole mood changes"></div></div></div><div class="cmod reveal"><div class="cmod-head"><div><span class="tag">Automotive</span><h3>Double Check Car Services</h3></div><p><b style="color:var(--ink);font-weight:600">Quality You Deserve, Price That Fits</b> — Service and offer campaign for a car maintenance centre.</p></div><div class="cmod-row"><div class="ci"><img loading="lazy" decoding="async" src="images/c08c06d598a8.webp" alt="Double Check Car Services — Quality You Deserve, Price That Fits"></div><div class="ci"><img loading="lazy" decoding="async" src="images/9e566413727b.webp" alt="Double Check Car Services — Are Your Tyres Road-Ready?"></div><div class="ci"><img loading="lazy" decoding="async" src="images/14fffe651046.webp" alt="Double Check Car Services — Winter Car-Prep Checklist"></div></div></div><div class="cmod reveal"><div class="cmod-head"><div><span class="tag">Medical</span><h3>Digestive Health Clinic</h3></div><p><b style="color:var(--ink);font-weight:600">No More Burning</b> — Health awareness series for a digestive care clinic.</p></div><div class="cmod-row"><div class="ci"><img loading="lazy" decoding="async" src="images/e7885cd75d69.webp" alt="Digestive Health Clinic — No More Burning — Your Stomach Can&#x27;t Take It"></div><div class="ci"><img loading="lazy" decoding="async" src="images/0bf8e9661eb4.webp" alt="Digestive Health Clinic — Stomach Comfort Starts With You"></div><div class="ci"><img loading="lazy" decoding="async" src="images/f0b59b1daff1.webp" alt="Digestive Health Clinic — Your Belly Is Full of Gas"></div></div></div><div class="cmod reveal"><div class="cmod-head"><div><span class="tag">Travel & Umrah</span><h3>United Tour Services</h3></div><p><b style="color:var(--ink);font-weight:600">This Year Mecca Isn&#x27;t Just a Wish</b> — Umrah season campaign for a Saudi travel company.</p></div><div class="cmod-row"><div class="ci"><img loading="lazy" decoding="async" src="images/519f1c4c6ab0.webp" alt="United Tour Services — this year Mecca isn&#x27;t just a wish"></div><div class="ci"><img loading="lazy" decoding="async" src="images/524cb4b58b34.webp" alt="United Tour Services — 8-day Umrah package"></div><div class="ci"><img loading="lazy" decoding="async" src="images/702121300cd2.webp" alt="United Tour Services — 15-day Umrah package"></div></div></div></div>
   </div>
-</section>
-<section id="about">
+</section><section id="works-strip"><div class="wrap"><div class="section-head reveal"><h2 class="section-title">More Work</h2><p class="section-note">A moving wall of campaigns across restaurants, medical, travel, finance and FMCG. Hover to pause.</p></div></div><div class="wstrip" aria-hidden="false"><div class="wtrack"><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/55a7ca4ed691.webp" alt="Becafe Gold design"></div><span class="wl">Becafe Gold</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/5f02402378ad.webp" alt="InstaPay design"></div><span class="wl">InstaPay</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/f9fb6c269d89.webp" alt="Kabsat Suwailem design"></div><span class="wl">Kabsat Suwailem</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/829a6e3f5c85.webp" alt="Kabsat Suwailem design"></div><span class="wl">Kabsat Suwailem</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/aa403064882f.webp" alt="Kabsat Suwailem design"></div><span class="wl">Kabsat Suwailem</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/9e85c06e8f0b.webp" alt="Al Thamal Medical Center design"></div><span class="wl">Al Thamal Medical Center</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/d1d00e79bf00.webp" alt="Al Thamal Medical Center design"></div><span class="wl">Al Thamal Medical Center</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/7099239cde1b.webp" alt="Al Thamal Medical Center design"></div><span class="wl">Al Thamal Medical Center</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/0939cf01ea2e.webp" alt="Hot Chicken design"></div><span class="wl">Hot Chicken</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/ebd41ba9b4a2.webp" alt="Hot Chicken design"></div><span class="wl">Hot Chicken</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/6e3d08771e53.webp" alt="Hot Chicken design"></div><span class="wl">Hot Chicken</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/b7a931456d03.webp" alt="Double Check Car Services design"></div><span class="wl">Double Check Car Services</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/a0295fc19976.webp" alt="Double Check Car Services design"></div><span class="wl">Double Check Car Services</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/516b4b409b86.webp" alt="Double Check Car Services design"></div><span class="wl">Double Check Car Services</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/cc4d231c7639.webp" alt="Marbya Tours design"></div><span class="wl">Marbya Tours</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/79185f3f32c7.webp" alt="Marbya Tours design"></div><span class="wl">Marbya Tours</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/df5209ddc3ff.webp" alt="Digestive Health Clinic design"></div><span class="wl">Digestive Health Clinic</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/d960a49fd297.webp" alt="Digestive Health Clinic design"></div><span class="wl">Digestive Health Clinic</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/be357f5fc1ca.webp" alt="Digestive Health Clinic design"></div><span class="wl">Digestive Health Clinic</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/8043be5b1e38.webp" alt="Monday&#x27;s Flavor design"></div><span class="wl">Monday&#x27;s Flavor</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/8f8011e6cc8a.webp" alt="Monday&#x27;s Flavor design"></div><span class="wl">Monday&#x27;s Flavor</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/048b86ceff4d.webp" alt="Monday&#x27;s Flavor design"></div><span class="wl">Monday&#x27;s Flavor</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/6fd19c7cfeeb.webp" alt="United Tour Services design"></div><span class="wl">United Tour Services</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/2b924f6fcf87.webp" alt="United Tour Services design"></div><span class="wl">United Tour Services</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/42f8b88755d8.webp" alt="United Tour Services design"></div><span class="wl">United Tour Services</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/590038a2e5b7.webp" alt="Orchid for Family Medicine design"></div><span class="wl">Orchid for Family Medicine</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/55a7ca4ed691.webp" alt="Becafe Gold design"></div><span class="wl">Becafe Gold</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/5f02402378ad.webp" alt="InstaPay design"></div><span class="wl">InstaPay</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/f9fb6c269d89.webp" alt="Kabsat Suwailem design"></div><span class="wl">Kabsat Suwailem</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/829a6e3f5c85.webp" alt="Kabsat Suwailem design"></div><span class="wl">Kabsat Suwailem</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/aa403064882f.webp" alt="Kabsat Suwailem design"></div><span class="wl">Kabsat Suwailem</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/9e85c06e8f0b.webp" alt="Al Thamal Medical Center design"></div><span class="wl">Al Thamal Medical Center</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/d1d00e79bf00.webp" alt="Al Thamal Medical Center design"></div><span class="wl">Al Thamal Medical Center</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/7099239cde1b.webp" alt="Al Thamal Medical Center design"></div><span class="wl">Al Thamal Medical Center</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/0939cf01ea2e.webp" alt="Hot Chicken design"></div><span class="wl">Hot Chicken</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/ebd41ba9b4a2.webp" alt="Hot Chicken design"></div><span class="wl">Hot Chicken</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/6e3d08771e53.webp" alt="Hot Chicken design"></div><span class="wl">Hot Chicken</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/b7a931456d03.webp" alt="Double Check Car Services design"></div><span class="wl">Double Check Car Services</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/a0295fc19976.webp" alt="Double Check Car Services design"></div><span class="wl">Double Check Car Services</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/516b4b409b86.webp" alt="Double Check Car Services design"></div><span class="wl">Double Check Car Services</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/cc4d231c7639.webp" alt="Marbya Tours design"></div><span class="wl">Marbya Tours</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/79185f3f32c7.webp" alt="Marbya Tours design"></div><span class="wl">Marbya Tours</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/df5209ddc3ff.webp" alt="Digestive Health Clinic design"></div><span class="wl">Digestive Health Clinic</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/d960a49fd297.webp" alt="Digestive Health Clinic design"></div><span class="wl">Digestive Health Clinic</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/be357f5fc1ca.webp" alt="Digestive Health Clinic design"></div><span class="wl">Digestive Health Clinic</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/8043be5b1e38.webp" alt="Monday&#x27;s Flavor design"></div><span class="wl">Monday&#x27;s Flavor</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/8f8011e6cc8a.webp" alt="Monday&#x27;s Flavor design"></div><span class="wl">Monday&#x27;s Flavor</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/048b86ceff4d.webp" alt="Monday&#x27;s Flavor design"></div><span class="wl">Monday&#x27;s Flavor</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/6fd19c7cfeeb.webp" alt="United Tour Services design"></div><span class="wl">United Tour Services</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/2b924f6fcf87.webp" alt="United Tour Services design"></div><span class="wl">United Tour Services</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/42f8b88755d8.webp" alt="United Tour Services design"></div><span class="wl">United Tour Services</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/590038a2e5b7.webp" alt="Orchid for Family Medicine design"></div><span class="wl">Orchid for Family Medicine</span></div></div></div><div class="wstrip rev" aria-hidden="false"><div class="wtrack"><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/1e0cb72398a5.webp" alt="Orchid for Family Medicine design"></div><span class="wl">Orchid for Family Medicine</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/347ed509246f.webp" alt="Orchid for Family Medicine design"></div><span class="wl">Orchid for Family Medicine</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/f6754252b64a.webp" alt="V Super Soda design"></div><span class="wl">V Super Soda</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/f9a8f2ecf04c.webp" alt="SuLinda design"></div><span class="wl">SuLinda</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/8cca4d8bb049.webp" alt="SuLinda design"></div><span class="wl">SuLinda</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/8ff7e551bff5.webp" alt="Ayla Beach design"></div><span class="wl">Ayla Beach</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/dadce07dba85.webp" alt="Ayla Beach design"></div><span class="wl">Ayla Beach</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/f1a6c62458f8.webp" alt="Ayla Beach design"></div><span class="wl">Ayla Beach</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/a39937f49616.webp" alt="Seoudi Supermarket design"></div><span class="wl">Seoudi Supermarket</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/a27e4c848d5f.webp" alt="Farm Products design"></div><span class="wl">Farm Products</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/bed7a0b60331.webp" alt="Delivery app design"></div><span class="wl">Delivery app</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/03ffbe07599d.webp" alt="Delivery app design"></div><span class="wl">Delivery app</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/8bb73ed02bc5.webp" alt="Molto Premium design"></div><span class="wl">Molto Premium</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/5fc32cf7136a.webp" alt="Molto Premium design"></div><span class="wl">Molto Premium</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/bd2054a24bc2.webp" alt="Chicken design"></div><span class="wl">Chicken</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/ec03781aa62f.webp" alt="Rovan design"></div><span class="wl">Rovan</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/a006623b1943.webp" alt="Natures Aid design"></div><span class="wl">Natures Aid</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/3a53949e61ca.webp" alt="Al Ghad Al Amthal design"></div><span class="wl">Al Ghad Al Amthal</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/752d20528a2d.webp" alt="Al Ghad Al Amthal design"></div><span class="wl">Al Ghad Al Amthal</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/ba1b3971acd6.webp" alt="Al Ghad Al Amthal design"></div><span class="wl">Al Ghad Al Amthal</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/f052fe3c8eaf.webp" alt="Perfect Start Company design"></div><span class="wl">Perfect Start Company</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/4e3652e4b359.webp" alt="Perfect Start Company design"></div><span class="wl">Perfect Start Company</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/644606ffc9ef.webp" alt="Itqan design"></div><span class="wl">Itqan</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/3e3bc77b9123.webp" alt="Awlad Tata design"></div><span class="wl">Awlad Tata</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/dffb289e64bd.webp" alt="El Saha Travel design"></div><span class="wl">El Saha Travel</span></div><div class="wcard"><div class="ci"><img loading="lazy" decoding="async" src="images/f8af657fab88.webp" alt="El Saha Travel design"></div><span class="wl">El Saha Travel</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/1e0cb72398a5.webp" alt="Orchid for Family Medicine design"></div><span class="wl">Orchid for Family Medicine</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/347ed509246f.webp" alt="Orchid for Family Medicine design"></div><span class="wl">Orchid for Family Medicine</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/f6754252b64a.webp" alt="V Super Soda design"></div><span class="wl">V Super Soda</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/f9a8f2ecf04c.webp" alt="SuLinda design"></div><span class="wl">SuLinda</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/8cca4d8bb049.webp" alt="SuLinda design"></div><span class="wl">SuLinda</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/8ff7e551bff5.webp" alt="Ayla Beach design"></div><span class="wl">Ayla Beach</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/dadce07dba85.webp" alt="Ayla Beach design"></div><span class="wl">Ayla Beach</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/f1a6c62458f8.webp" alt="Ayla Beach design"></div><span class="wl">Ayla Beach</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/a39937f49616.webp" alt="Seoudi Supermarket design"></div><span class="wl">Seoudi Supermarket</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/a27e4c848d5f.webp" alt="Farm Products design"></div><span class="wl">Farm Products</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/bed7a0b60331.webp" alt="Delivery app design"></div><span class="wl">Delivery app</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/03ffbe07599d.webp" alt="Delivery app design"></div><span class="wl">Delivery app</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/8bb73ed02bc5.webp" alt="Molto Premium design"></div><span class="wl">Molto Premium</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/5fc32cf7136a.webp" alt="Molto Premium design"></div><span class="wl">Molto Premium</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/bd2054a24bc2.webp" alt="Chicken design"></div><span class="wl">Chicken</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/ec03781aa62f.webp" alt="Rovan design"></div><span class="wl">Rovan</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/a006623b1943.webp" alt="Natures Aid design"></div><span class="wl">Natures Aid</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/3a53949e61ca.webp" alt="Al Ghad Al Amthal design"></div><span class="wl">Al Ghad Al Amthal</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/752d20528a2d.webp" alt="Al Ghad Al Amthal design"></div><span class="wl">Al Ghad Al Amthal</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/ba1b3971acd6.webp" alt="Al Ghad Al Amthal design"></div><span class="wl">Al Ghad Al Amthal</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/f052fe3c8eaf.webp" alt="Perfect Start Company design"></div><span class="wl">Perfect Start Company</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/4e3652e4b359.webp" alt="Perfect Start Company design"></div><span class="wl">Perfect Start Company</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/644606ffc9ef.webp" alt="Itqan design"></div><span class="wl">Itqan</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/3e3bc77b9123.webp" alt="Awlad Tata design"></div><span class="wl">Awlad Tata</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/dffb289e64bd.webp" alt="El Saha Travel design"></div><span class="wl">El Saha Travel</span></div><div class="wcard" aria-hidden="true"><div class="ci"><img loading="lazy" decoding="async" src="images/f8af657fab88.webp" alt="El Saha Travel design"></div><span class="wl">El Saha Travel</span></div></div></div></section>
+<section id="about" class="paper">
     <div class="wrap about-grid">
       <div class="about-media reveal"><img loading="lazy" decoding="async" src="images/cf420bd7bcdf.webp" alt="Mahmoud Samy portrait"></div>
       <div class="about-content">
@@ -1226,7 +1258,7 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
       </div>
     </div>
   </section>
-<section id="skills" style="border-bottom:1px solid var(--line);">
+<section id="skills" class="paper" style="border-bottom:1px solid var(--line);">
     <div class="wrap">
       <div class="section-head reveal">
         <h2 class="section-title">Skills</h2>
@@ -1303,7 +1335,7 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
       </div>
     </div>
   </section>
-<section id="testimonials">
+<section id="testimonials" class="paper">
     <div class="wrap">
       <div class="section-head reveal">
         <h2 class="section-title">What Clients Say</h2>
@@ -2527,7 +2559,7 @@ if(s.indexOf('images/')===0){t.dataset.fb='1';t.src=base+s;}}},true);})();
      logo: "images/xxx-logo.webp",       // transparent logo for the light panel
      logoAlt: "images/xxx-logo-white.webp", // logo version for the dark/colour panel
      logoBg: "#0c0c0e",                  // colour of the second logo panel
-     colors: [{hex:"#C7973E", name:"Gold"}, {hex:"#121214", name:"Ink"}],
+     colors: [{hex:"#C8FF2E", name:"Gold"}, {hex:"#121214", name:"Ink"}],
      fonts: [{name:"Fraunces", use:"Headlines"}],
      gallery: [{src:"images/xxx-1.webp", caption:"Business cards", wide:true}]
    }
